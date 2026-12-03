@@ -8,15 +8,49 @@
 
 Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](https://www.6bernova.fun)
 
-### 👉 [Télécharger Fichiers 6b](https://github.com/alexter13/fichiers-6b/releases/latest/download/Fichiers6b.apk) 👈
+### 👉 [Télécharger Fichiers 6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.0.2**) · Android 8.0 ou plus récent · 7,7 Mo · [toutes les versions](https://github.com/alexter13/fichiers-6b/releases)*
+*Lien direct, toujours la dernière version (actuellement **2.1.1**) · Android 8.0 ou plus récent · 7,7 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/releases)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.0.2
+## 🆕 Nouveautés de la version 2.1.1
+
+**La mise à jour est vérifiée à chaque ouverture de l'appli :**
+
+- 🔄 **À chaque ouverture** (démarrage, ou retour dans l'appli), Fichiers 6b regarde si une version plus récente est publiée. Jusqu'à la 2.1.0, il ne le faisait qu'au démarrage complet et au plus une fois toutes les 12 heures : une version publiée entre-temps n'était pas vue
+- 📶 **Une vérification qui échoue ne bloque plus rien** : sans réseau au moment de l'ouverture, l'ouverture suivante réessaie
+- ⏳ **« Plus tard »** : la proposition revient au prochain démarrage de l'appli, ou quand vous y revenez après plus de 10 minutes ; *Réglages → Rechercher une mise à jour maintenant* la repropose à tout moment
+- 🪟 La fenêtre « Mise à jour disponible » **n'interrompt plus** une boîte de dialogue ouverte ni une copie en cours : elle attend que la place soit libre
+- 🔓 Si Android demande d'autoriser l'installation, la mise à jour est reproposée dès le retour des réglages
+- ℹ️ **Réglages → Mises à jour** : date de la dernière vérification et sa réponse (à jour, version disponible, ou motif de l'échec)
+
+### Version 2.1.0
+
+**Analyse Wi-Fi** (Accueil → *Analyse Wi-Fi*, ou Outils réseau → Wi-Fi) :
+
+- 📡 **Réseaux** : toutes les bornes à portée en 2,4, 5 et 6 GHz, avec canal, largeur, norme, sécurité, WPS et signal ; filtre par bande, tri par signal, canal ou nom ; détail d'une borne (adresse, plage de fréquences, flux MIMO, nombre d'appareils connectés et occupation du canal quand la borne les annonce)
+- 📊 **Canaux** : graphique d'occupation de chaque bande et **canal conseillé pour votre borne**. Les voisins comptent selon leur signal, une box qui diffuse plusieurs noms n'est comptée qu'une fois, les canaux soumis à la détection de radars sont signalés, et l'appli ne conseille pas de changer pour un gain infime
+- 📶 **Signal** : détails de la connexion (débits négociés, norme, sécurité, adresses), courbe du signal sur 5 minutes, changements de borne, et **relevé de couverture** pièce par pièce
+- 🔒 **Sécurité** : constats tirés de ce que les bornes annoncent (réseau ouvert, WEP, WPA de première génération, TKIP, WPS, trames de gestion non protégées, réseau du même nom que le vôtre moins protégé, réseaux faibles à portée)
+- 📤 **Export** : compte rendu à partager, ou à enregistrer avec le relevé CSV dans *Documents/Fichiers 6b*
+- 🛡️ Écoute passive uniquement : rien n'est émis vers les réseaux observés et aucun mot de passe n'est testé. L'ancien onglet Wi-Fi demandait, sur Android 13 et plus, une autorisation insuffisante pour lister les réseaux voisins : corrigé, et l'autorisation « Appareils à proximité » n'est plus déclarée
+
+**Sauvegarde du téléphone vers Google Drive**, revue de bout en bout contre un simulateur de son API (coupures, quotas, surcharges) :
+
+- 🚀 **Google Drive : sauvegarde beaucoup plus rapide.** La 2.0.2 relisait tout le dossier de destination deux fois par fichier envoyé ; un dossier n'est plus lu qu'une fois, et chaque fichier demande deux requêtes au lieu de quatre
+- 🎬 **Gros fichiers (vidéos) envoyés par blocs, avec reprise** : après une coupure du Wi-Fi, un arrêt de l'appli ou une suspension par Android, l'envoi reprend où il s'était arrêté. Le fichier est lu directement sur le téléphone (il fallait autant d'espace libre que sa taille), « Arrêter » est immédiat et l'avancement s'affiche en pourcentage
+- 📶 **« En Wi-Fi uniquement » vaut aussi pour « Sauvegarder maintenant »** : sans Wi-Fi, la sauvegarde attend et l'écran le dit ; si le Wi-Fi décroche en route, elle se suspend au lieu de continuer en données mobiles
+- 💽 **Drive plein** : prévenu avant de lancer (espace libre comparé à ce qui reste à envoyer) ; en cours de route, arrêt net avec un message clair, et ce qui est déjà envoyé reste restaurable
+- 🔁 Surcharges passagères de Google (429 / 503) : nouvelle tentative automatique
+- ⏱️ **Android 15 et plus** limite à 6 heures par jour les transferts en arrière-plan : la sauvegarde l'indique, continue par étapes et repart à pleine vitesse dès que vous ouvrez l'appli
+- 🔑 Connexion à Google Drive refusée : le motif donné par Google est affiché, au lieu de « Connexion annulée »
+- 📁 **FTP / FTPS** : un envoi refusé par le serveur en fin de transfert (disque plein, quota) n'est plus compté comme réussi
+- 🧹 **Libérer de l'espace** : avant de retirer un fichier du téléphone, sa présence est relue sur le serveur à l'instant
+
+### Version 2.0.2
 
 - ☁️ **Google Drive reste proposé comme destination** de la sauvegarde du téléphone et des sauvegardes automatiques, même après un redémarrage ou une mise à jour de l'appli (il fallait auparavant l'avoir rouvert depuis l'accueil, sinon la liste des destinations restait vide)
 - 💬 **Un bouton grisé dit toujours pourquoi** : sur l'écran « Sauvegarde du téléphone », le motif s'affiche juste au-dessus (destination à choisir, mot de passe trop court, mots de passe différents, aucun dossier coché)
@@ -118,7 +152,7 @@ La plupart des explorateurs de fichiers gratuits du Play Store se financent par 
 
 ## 📥 Installation
 
-1. Sur le téléphone, touchez **[Télécharger Fichiers 6b](https://github.com/alexter13/fichiers-6b/releases/latest/download/Fichiers6b.apk)** : le fichier `Fichiers6b.apk` se télécharge.
+1. Sur le téléphone, touchez **[Télécharger Fichiers 6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk)** : le fichier `Fichiers6b.apk` se télécharge.
 2. Ouvrez le fichier téléchargé (notification ou dossier **Téléchargements**).
 3. Si Android le demande, autorisez votre navigateur à **installer des applications inconnues**, puis revenez en arrière et touchez **Installer**.
 4. Si **Google Play Protect** affiche un avertissement (normal pour une application hors Play Store) : touchez **Plus de détails** → **Installer quand même**.
@@ -126,7 +160,7 @@ La plupart des explorateurs de fichiers gratuits du Play Store se financent par 
 
 #### 🔄 Mises à jour automatiques
 
-Inutile de revenir sur cette page : quand une nouvelle version est publiée, **l'application vous prévient elle-même** (« Mise à jour disponible ») et l'installe en un geste. Vos réglages, connexions et favoris sont conservés.
+Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde si une nouvelle version est publiée**, vous prévient (« Mise à jour disponible ») et l'installe en un geste. Vos réglages, connexions et favoris sont conservés. La date de la dernière vérification est affichée dans *Réglages → Mises à jour*.
 
 ---
 
@@ -181,7 +215,8 @@ Inutile de revenir sur cette page : quand une nouvelle version est publiée, **l
 - **FTPS / FTP**
 - **Découverte du réseau** : détection automatique des NAS et serveurs du Wi-Fi (SMB, SFTP, FTP, WebDAV) et **liste des partages** d'un serveur, connexion pré-remplie en un geste
 - **Audit de sécurité** des appareils détectés (une vingtaine de vérifications, rapport Markdown à partager ou enregistrer)
-- **Outils réseau** : ping, ports, DNS, Wi-Fi, réveil à distance
+- **Analyse Wi-Fi** : réseaux à portée (2,4 / 5 / 6 GHz), occupation des canaux et canal conseillé, suivi du signal et relevé de couverture, constats de sécurité, compte rendu et relevé CSV
+- **Outils réseau** : ping, ports, DNS, connexion Wi-Fi, réveil à distance
 - **Envoi vers un téléphone par QR code** : le destinataire scanne et reçoit les fichiers par le Wi-Fi (avec Fichiers 6b : dossier « Téléchargements/Fichiers 6b reçus » ; sans l'appli ou sur iPhone : page de téléchargement). Adresse secrète à usage unique (jeton 128 bits), seuls les fichiers choisis sont visibles, arrêt automatique après 15 min d'inactivité
 - **Partage Wi-Fi vers PC** : récupérez (et déposez) des fichiers du téléphone depuis le navigateur d'un ordinateur, sans câble ni logiciel
 - Copier et déplacer **entre tous les emplacements** : téléphone ↔ Drive ↔ Nextcloud ↔ NAS ↔ serveur
@@ -202,7 +237,7 @@ Inutile de revenir sur cette page : quand une nouvelle version est publiée, **l
 - **Export de la configuration** (connexions avec mots de passe, favoris, réglages, sauvegardes automatiques) dans un fichier `.f6b` chiffré **AES-256-GCM** (clé dérivée du mot de passe par PBKDF2, 600 000 itérations)
 - **Sauvegarde du coffre-fort** en ZIP chiffré AES-256, restauration directe dans le coffre
 - **Changer de téléphone** : tout transférer vers le nouveau téléphone par QR code (configuration et coffre chiffrés, fichiers remis à leur place)
-- **Sauvegarde du téléphone** vers Google Drive, NAS ou serveur (incrémentale, automatique ou à la demande) et **restauration** sur n'importe quel téléphone
+- **Sauvegarde du téléphone** vers Google Drive, NAS ou serveur (incrémentale, automatique ou à la demande, en Wi-Fi uniquement si vous le souhaitez ; sur Google Drive, une grosse vidéo interrompue reprend où elle s'était arrêtée) et **restauration** sur n'importe quel téléphone
 - **Rangement automatique** par règles (tri par type, déplacement, corbeille des fichiers anciens)
 
 ### 📂 Android/data et Android/obb (Shizuku)
@@ -265,6 +300,10 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 **La sauvegarde du téléphone remplace-t-elle celle de Google ?** Non, elle la complète : Android ne permet à aucune application de copier les données internes des autres applis (conversations, SMS, contacts). La sauvegarde Google du téléphone s'en charge ; Fichiers 6b sauvegarde vos fichiers (photos, documents, médias WhatsApp...), ses propres réglages et le coffre-fort, là où vous le choisissez.
 
+**La sauvegarde du téléphone affiche « Suspendue par Android » ?** À partir d'Android 15, le système limite à 6 heures par jour les transferts de données d'une appli en arrière-plan. La sauvegarde continue alors par étapes ; ouvrez Fichiers 6b pour qu'elle reparte à pleine vitesse. Rien n'est perdu : seuls les fichiers manquants sont envoyés (sur Google Drive, même une grosse vidéo reprend où elle s'était arrêtée).
+
+**L'appli ne me propose pas une mise à jour qui vient de sortir ?** GitHub met jusqu'à 5 minutes à diffuser une nouvelle version. Depuis la 2.1.1, l'appli vérifie à chaque ouverture ; *Réglages → Mises à jour* indique quand elle l'a fait pour la dernière fois et ce qu'elle a trouvé. Les versions 2.1.0 et précédentes ne vérifiaient qu'une fois toutes les 12 heures : touchez *Réglages → Rechercher une mise à jour maintenant*.
+
 **Où trouver une ancienne version ?** Sur la page [Releases](https://github.com/alexter13/fichiers-6b/releases) : chaque version y garde son APK, ses notes et son empreinte.
 
 **Pourquoi un PDF n'est-il pas partagé « sans métadonnées » ?** Il est protégé par un mot de passe ou chiffré : ses informations ne peuvent pas être retirées sans le mot de passe du propriétaire. Plutôt que de l'envoyer tel quel à votre insu, l'appli refuse et vous laisse choisir le partage normal.
@@ -279,7 +318,9 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 **Mes RAR ne s'ouvrent pas ?** Depuis la 1.7, tous les formats RAR sont lus (RAR 1.5 à RAR 7). Seule exception : les archives créées avec un dictionnaire géant (option WinRAR 7 de plus d'1 Go) dépassent la mémoire d'un téléphone ; un message l'indique clairement.
 
-**Pourquoi l'appli peut demander la « Position » ?** Uniquement dans Outils réseau > Wi-Fi, si vous voulez voir le nom du réseau connecté : Android le cache sans cette autorisation. Elle n'est jamais demandée ailleurs et aucune position n'est enregistrée. La liste des réseaux voisins utilise, depuis Android 13, l'autorisation « Appareils à proximité » déclarée sans localisation.
+**Pourquoi l'appli peut demander la « Position » ?** Uniquement sur l'écran *Analyse Wi-Fi* : Android ne donne la liste des réseaux Wi-Fi voisins, et le nom du réseau connecté, qu'aux applis autorisées à connaître la position exacte, localisation activée. L'appli ne lit jamais votre position, et cette liste ne quitte le téléphone que si vous partagez vous-même le compte rendu. L'onglet « Signal » fonctionne sans cette autorisation.
+
+**La liste des réseaux Wi-Fi ne se met à jour que toutes les 30 secondes ?** C'est une limite d'Android : 4 balayages par période de 2 minutes. Elle se lève dans *Options pour les développeurs → Limitation de la recherche Wi-Fi*. Les appareils connectés aux bornes ne sont pas visibles : il faudrait une carte Wi-Fi en mode moniteur, ce qu'un téléphone ne permet pas.
 
 **L'audit de sécurité est-il risqué pour mes appareils ?** Non : il ne fait que des lectures (bannières, négociations de protocole, accès invité ou anonyme, communautés SNMP par défaut) et n'essaie aucun mot de passe. N'auditez qu'un réseau qui vous appartient ou pour lequel vous avez une autorisation.
 
@@ -289,7 +330,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.0.2 : `ad813ab0ad3a585d67923e154c3ad602ba062473c2c644d08d936d4064bab5f1` (aussi affichée sur la page de la [version 2.0.2](https://github.com/alexter13/fichiers-6b/releases/tag/v2.0.2))
+- Empreinte SHA-256 de l'APK 2.1.1 : `bd1ebb5f7607ad6d6490e1d4b49b3cc3990ac6d4e5a515a768aa6211c40da70f`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
