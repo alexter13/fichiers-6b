@@ -1,8 +1,8 @@
 {
-  "version": "2.0.2",
+  "version": "2.1.0",
   "apk": "Fichiers6b.apk",
-  "url": "https://github.com/alexter13/fichiers-6b/releases/download/v2.0.2/Fichiers6b.apk",
-  "size": 8046524,
-  "sha256": "ad813ab0ad3a585d67923e154c3ad602ba062473c2c644d08d936d4064bab5f1",
-  "notes": "- Google Drive reste proposé comme destination de sauvegarde après un redémarrage ou une mise à jour de l'appli.\n- Sauvegarde du téléphone : un bouton grisé dit toujours pourquoi (destination, mot de passe, dossiers).\n- Boutons « Connecter Google Drive » et « Ajouter un NAS / serveur » dans la section Destination.\n- Destination supprimée signalée à l'écran."
+  "url": "https://github.com/alexter13/fichiers-6b/releases/download/v2.1.0/Fichiers6b.apk",
+  "size": 8112000,
+  "sha256": "d1b134c8a2cfd92bd5ed2afb9463a9857e9459b4764238ecea4104ebd2a47fbe",
+  "notes": "- Nouveau : analyse Wi-Fi (réseaux à portée, occupation des canaux et canal conseillé, suivi du signal, relevé de couverture, constats de sécurité, export).\n- L'ancien onglet Wi-Fi demandait, sur Android 13 et plus, une autorisation insuffisante pour lister les réseaux voisins : corrigé.\n- Google Drive : sauvegarde bien plus rapide, gros fichiers envoyés par blocs avec reprise après coupure.\n- « En Wi-Fi uniquement » vaut aussi pour « Sauvegarder maintenant » ; Drive plein prévenu avant de lancer.\n- FTP / FTPS : un envoi refusé en fin de transfert n'est plus compté comme réussi."
 }
