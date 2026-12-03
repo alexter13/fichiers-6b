@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "apk": "Fichiers6b.apk",
-  "url": "https://github.com/alexter13/fichiers-6b/releases/download/v2.1.0/Fichiers6b.apk",
-  "size": 8112000,
-  "sha256": "d1b134c8a2cfd92bd5ed2afb9463a9857e9459b4764238ecea4104ebd2a47fbe",
-  "notes": "- Nouveau : analyse Wi-Fi (réseaux à portée, occupation des canaux et canal conseillé, suivi du signal, relevé de couverture, constats de sécurité, export).\n- L'ancien onglet Wi-Fi demandait, sur Android 13 et plus, une autorisation insuffisante pour lister les réseaux voisins : corrigé.\n- Google Drive : sauvegarde bien plus rapide, gros fichiers envoyés par blocs avec reprise après coupure.\n- « En Wi-Fi uniquement » vaut aussi pour « Sauvegarder maintenant » ; Drive plein prévenu avant de lancer.\n- FTP / FTPS : un envoi refusé en fin de transfert n'est plus compté comme réussi."
+  "url": "https://github.com/alexter13/fichiers-6b/releases/download/v2.1.1/Fichiers6b.apk",
+  "size": 8111996,
+  "sha256": "bd1ebb5f7607ad6d6490e1d4b49b3cc3990ac6d4e5a515a768aa6211c40da70f",
+  "notes": "- La mise à jour est désormais vérifiée à chaque ouverture de l'appli (démarrage ou retour dans l'appli), et non plus au maximum deux fois par jour.\n- Une vérification qui échoue (pas de réseau) ne bloque plus les suivantes.\n- « Plus tard » : la proposition revient au prochain démarrage de l'appli, ou quand vous y revenez après plus de 10 minutes.\n- La fenêtre de mise à jour n'interrompt plus une boîte de dialogue ouverte ni une copie en cours.\n- Réglages > Mises à jour : date et résultat de la dernière vérification.\n- Rappel 2.1.0 : analyse Wi-Fi (réseaux, canaux, signal, sécurité) et sauvegarde Google Drive plus rapide, avec reprise des gros fichiers."
 }
