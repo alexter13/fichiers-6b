@@ -10,13 +10,30 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers 6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.1.1**) · Android 8.0 ou plus récent · 7,7 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/releases)*
+*Lien direct, toujours la dernière version (actuellement **2.2.0**) · Android 8.0 ou plus récent · 8,1 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/releases)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.1.1
+## 🆕 Nouveautés de la version 2.2.0
+
+**L'analyse Wi-Fi s'enrichit** (Accueil → *Analyse Wi-Fi*) :
+
+- 🏷️ **Réseaux** : le **fabricant** de chaque borne (Sagemcom, Freebox, TP-Link…), reconnu sans connexion grâce à une table embarquée, et une **distance théorique** en champ libre, pour comparer deux bornes
+- 💯 **Canaux** : une **note sur 100** devant chaque canal (100 = aucun voisin)
+- 🧭 **Signal** : un **cadran à aiguille** de -100 à -20 dBm, avec le minimum, la moyenne et le maximum de la session
+- 📈 **Évolution** (nouvel onglet) : le niveau de **toutes les bornes** à chaque balayage, sur 15 minutes, par bande
+- 🧰 **Outils** (nouvel onglet) :
+  - 🩺 **Diagnostic Wi-Fi** : signal, débit, bande, canal, sécurité, adresse IP, réponse de la box, du DNS et d'Internet ; chaque constat est classé et accompagné d'un conseil
+  - ⚡ **Test de débit** : latence, gigue, débit descendant et montant (mesure vers les serveurs de Cloudflare, lancée uniquement à votre demande ; consomme des données)
+  - 🎯 **Recherche de borne** : cadran, tendance (« vous vous rapprochez / vous vous éloignez ») et bip qui s'accélère quand le signal monte
+  - 💻 **Appareils connectés** : qui est sur votre réseau
+  - 🌐 **Interface de la box** : ouvre la page d'administration de la box dans le navigateur
+
+> La distance est calculée comme s'il n'y avait aucun obstacle : un mur ou un plancher la fausse largement.
+
+### Version 2.1.1
 
 **La mise à jour est vérifiée à chaque ouverture de l'appli :**
 
@@ -146,7 +163,7 @@ La plupart des explorateurs de fichiers gratuits du Play Store se financent par 
 - ❌ **Aucun traqueur ni statistique** : aucune bibliothèque d'analyse (Google Analytics, Firebase, Facebook SDK…) n'est intégrée
 - ❌ **Aucun compte** à créer, aucune inscription, aucun e-mail demandé
 - ❌ **Aucun abonnement**, aucun achat intégré, aucune fonction bloquée
-- ✅ **Vos fichiers restent sur votre téléphone** : l'application ne communique qu'avec les serveurs que **vous** configurez (Google Drive, NAS, serveur SFTP…)
+- ✅ **Vos fichiers restent sur votre téléphone** : l'application ne communique qu'avec les serveurs que **vous** configurez (Google Drive, NAS, serveur SFTP…), avec GitHub pour ses mises à jour, et avec les services que vous lancez vous-même (test de débit, vérification VirusTotal)
 
 ---
 
@@ -215,7 +232,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **FTPS / FTP**
 - **Découverte du réseau** : détection automatique des NAS et serveurs du Wi-Fi (SMB, SFTP, FTP, WebDAV) et **liste des partages** d'un serveur, connexion pré-remplie en un geste
 - **Audit de sécurité** des appareils détectés (une vingtaine de vérifications, rapport Markdown à partager ou enregistrer)
-- **Analyse Wi-Fi** : réseaux à portée (2,4 / 5 / 6 GHz), occupation des canaux et canal conseillé, suivi du signal et relevé de couverture, constats de sécurité, compte rendu et relevé CSV
+- **Analyse Wi-Fi** : réseaux à portée (2,4 / 5 / 6 GHz) avec fabricant et distance théorique, occupation et note des canaux, canal conseillé, cadran et suivi du signal, relevé de couverture, évolution de toutes les bornes, constats de sécurité, diagnostic de la connexion, test de débit, recherche de borne, compte rendu et relevé CSV
 - **Outils réseau** : ping, ports, DNS, connexion Wi-Fi, réveil à distance
 - **Envoi vers un téléphone par QR code** : le destinataire scanne et reçoit les fichiers par le Wi-Fi (avec Fichiers 6b : dossier « Téléchargements/Fichiers 6b reçus » ; sans l'appli ou sur iPhone : page de téléchargement). Adresse secrète à usage unique (jeton 128 bits), seuls les fichiers choisis sont visibles, arrêt automatique après 15 min d'inactivité
 - **Partage Wi-Fi vers PC** : récupérez (et déposez) des fichiers du téléphone depuis le navigateur d'un ordinateur, sans câble ni logiciel
@@ -279,6 +296,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 - ⚠️ Avertissement clair pour les protocoles non chiffrés (FTP, WebDAV en http://)
 - 🧾 **Journal d'erreurs 100 % local** : aucun envoi automatique, le rapport n'est transmis que si vous le décidez, après l'avoir lu
 - 🦠 **Vérification VirusTotal** : seule l'empreinte SHA-256 du fichier est consultée, le fichier n'est jamais envoyé
+- ⚡ **Test de débit** : mesure vers `speed.cloudflare.com`, uniquement quand vous touchez *Lancer le test* ; aucun fichier ni identifiant n'est envoyé, seulement des données de remplissage. Le diagnostic Wi-Fi ouvre une connexion à `github.com` pour vérifier l'accès à Internet
 - 📦 **Mises à jour vérifiées** : empreinte SHA-256 et certificat de signature contrôlés avant chaque installation
 - Google Drive : connexion officielle via les services Google ; aucun mot de passe ne transite par l'application
 
@@ -330,7 +348,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.1.1 : `bd1ebb5f7607ad6d6490e1d4b49b3cc3990ac6d4e5a515a768aa6211c40da70f`
+- Empreinte SHA-256 de l'APK 2.2.0 : `b3ea3309f1faa5476acc0062b0816dada0d6bf453cea3aa3158a3511b09a3b11`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
