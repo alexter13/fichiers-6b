@@ -1,8 +1,8 @@
 {
-  "version": "2.1.1",
+  "version": "2.2.0",
   "apk": "Fichiers6b.apk",
-  "url": "https://github.com/alexter13/fichiers-6b/releases/download/v2.1.1/Fichiers6b.apk",
-  "size": 8111996,
-  "sha256": "bd1ebb5f7607ad6d6490e1d4b49b3cc3990ac6d4e5a515a768aa6211c40da70f",
-  "notes": "- La mise à jour est désormais vérifiée à chaque ouverture de l'appli (démarrage ou retour dans l'appli), et non plus au maximum deux fois par jour.\n- Une vérification qui échoue (pas de réseau) ne bloque plus les suivantes.\n- « Plus tard » : la proposition revient au prochain démarrage de l'appli, ou quand vous y revenez après plus de 10 minutes.\n- La fenêtre de mise à jour n'interrompt plus une boîte de dialogue ouverte ni une copie en cours.\n- Réglages > Mises à jour : date et résultat de la dernière vérification.\n- Rappel 2.1.0 : analyse Wi-Fi (réseaux, canaux, signal, sécurité) et sauvegarde Google Drive plus rapide, avec reprise des gros fichiers."
+  "url": "https://github.com/alexter13/fichiers-6b/releases/download/v2.2.0/Fichiers6b.apk",
+  "size": 8477040,
+  "sha256": "b3ea3309f1faa5476acc0062b0816dada0d6bf453cea3aa3158a3511b09a3b11",
+  "notes": "- Analyse Wi-Fi, onglet Réseaux : fabricant de chaque borne et distance théorique.\n- Onglet Canaux : note sur 100 devant chaque canal.\n- Onglet Signal : cadran à aiguille avec minimum, moyenne et maximum.\n- Nouvel onglet Évolution : niveau de toutes les bornes dans le temps.\n- Nouvel onglet Outils : diagnostic Wi-Fi, test de débit, recherche de borne avec bip, appareils connectés, interface de la box."
 }
