@@ -1,8 +1,8 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "apk": "Fichiers6b.apk",
-  "url": "https://github.com/alexter13/fichiers-6b/releases/download/v2.2.0/Fichiers6b.apk",
-  "size": 8477040,
-  "sha256": "b3ea3309f1faa5476acc0062b0816dada0d6bf453cea3aa3158a3511b09a3b11",
-  "notes": "- Analyse Wi-Fi, onglet Réseaux : fabricant de chaque borne et distance théorique.\n- Onglet Canaux : note sur 100 devant chaque canal.\n- Onglet Signal : cadran à aiguille avec minimum, moyenne et maximum.\n- Nouvel onglet Évolution : niveau de toutes les bornes dans le temps.\n- Nouvel onglet Outils : diagnostic Wi-Fi, test de débit, recherche de borne avec bip, appareils connectés, interface de la box."
+  "url": "https://github.com/alexter13/fichiers-6b/releases/download/v2.3.0/Fichiers6b.apk",
+  "size": 9009307,
+  "sha256": "007b3ac2a8710a690db03b8e29d1247876b07c61d7d70930e4f02303e2537d78",
+  "notes": "- Sécurité : repère une borne d'une autre origine qui émet votre réseau.\n- Journal de surveillance : coupures, changements de borne, signal faible et pertes d'Internet, notés avec l'heure.\n- Débit interne vers un de vos serveurs, historique des débits, latence en continu.\n- Carte de couverture : vos mesures posées sur une photo ou un plan.\n- Compte rendu PDF, noms personnalisés des appareils, widget Wi-Fi pour l'écran d'accueil."
 }
