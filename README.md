@@ -10,13 +10,29 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers 6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.2.0**) · Android 8.0 ou plus récent · 8,1 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/releases)*
+*Lien direct, toujours la dernière version (actuellement **2.3.0**) · Android 8.0 ou plus récent · 8,6 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/releases)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.2.0
+## 🆕 Nouveautés de la version 2.3.0
+
+**Neuf ajouts autour du réseau** (Accueil → *Analyse Wi-Fi*, onglets *Sécurité* et *Outils*) :
+
+- 🕵️ **Bornes suspectes** : l'onglet *Sécurité* signale votre réseau émis par un boîtier sans lien avec votre borne (ni adresse dérivée, ni même fabricant), et les réseaux voisins diffusés à la fois chiffrés et ouverts. Écoute passive, rien n'est émis
+- 👁️ **Journal de surveillance** : laissez-le tourner quelques heures ; chaque **coupure** (avec sa durée), **changement de borne**, **chute de signal** ou **perte d'Internet** est noté avec l'heure. Une notification reste affichée tant qu'il tourne
+- 🗄️ **Débit interne** : mesure l'envoi et la réception entre le téléphone et un de **vos serveurs** déjà enregistrés (SMB, SFTP, FTP, WebDAV), sans passer par Internet. Comparé au test de débit, il dit si le frein vient du Wi-Fi ou de la ligne
+- 🕘 **Historique des débits** : chaque mesure est gardée avec la date, le réseau et le signal ; graphique, filtre et export CSV
+- 📉 **Latence en continu** : temps de réponse de la box et d'Internet seconde par seconde, **gigue** et **pertes**, avec un avis clair avant une visio
+- 🗺️ **Carte de couverture** : choisissez une photo ou un plan du logement, puis touchez l'endroit où vous êtes ; chaque point garde le signal mesuré. La carte se partage en image
+- 📄 **Compte rendu PDF** : connexion, diagnostic, bornes, note des canaux, sécurité, signal, débits et journal réunis dans un document à partager
+- 🏷️ **Noms des appareils** (*Découverte du réseau*) : donnez un nom à chaque appareil ; ceux jamais vus sur ce réseau portent l'étiquette **Nouveau**
+- 📱 **Widget Wi-Fi** pour l'écran d'accueil : signal, débit négocié, bande et canal
+
+> **À savoir.** Écran éteint, le journal ne note que les coupures et les reconnexions. Android ne donne plus l'adresse matérielle des autres appareils : hors machines Windows et Samba, un appareil est reconnu à son adresse IP, et réapparaît comme nouveau s'il en change. Le widget n'affiche le nom du réseau que si l'appli est ouverte ou si la surveillance tourne.
+
+### Version 2.2.0
 
 **L'analyse Wi-Fi s'enrichit** (Accueil → *Analyse Wi-Fi*) :
 
@@ -163,7 +179,7 @@ La plupart des explorateurs de fichiers gratuits du Play Store se financent par 
 - ❌ **Aucun traqueur ni statistique** : aucune bibliothèque d'analyse (Google Analytics, Firebase, Facebook SDK…) n'est intégrée
 - ❌ **Aucun compte** à créer, aucune inscription, aucun e-mail demandé
 - ❌ **Aucun abonnement**, aucun achat intégré, aucune fonction bloquée
-- ✅ **Vos fichiers restent sur votre téléphone** : l'application ne communique qu'avec les serveurs que **vous** configurez (Google Drive, NAS, serveur SFTP…), avec GitHub pour ses mises à jour, et avec les services que vous lancez vous-même (test de débit, vérification VirusTotal)
+- ✅ **Vos fichiers restent sur votre téléphone** : l'application ne communique qu'avec les serveurs que **vous** configurez (Google Drive, NAS, serveur SFTP…), avec GitHub pour ses mises à jour, et avec les services que vous lancez vous-même (test de débit, latence en continu, vérification VirusTotal)
 
 ---
 
@@ -232,7 +248,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **FTPS / FTP**
 - **Découverte du réseau** : détection automatique des NAS et serveurs du Wi-Fi (SMB, SFTP, FTP, WebDAV) et **liste des partages** d'un serveur, connexion pré-remplie en un geste
 - **Audit de sécurité** des appareils détectés (une vingtaine de vérifications, rapport Markdown à partager ou enregistrer)
-- **Analyse Wi-Fi** : réseaux à portée (2,4 / 5 / 6 GHz) avec fabricant et distance théorique, occupation et note des canaux, canal conseillé, cadran et suivi du signal, relevé de couverture, évolution de toutes les bornes, constats de sécurité, diagnostic de la connexion, test de débit, recherche de borne, compte rendu et relevé CSV
+- **Analyse Wi-Fi** : réseaux à portée (2,4 / 5 / 6 GHz) avec fabricant et distance théorique, occupation et note des canaux, canal conseillé, cadran et suivi du signal, relevé et carte de couverture, évolution de toutes les bornes, constats de sécurité et bornes suspectes, diagnostic de la connexion, test de débit, débit interne, historique des débits, latence en continu, recherche de borne, journal de surveillance, compte rendu PDF et relevé CSV, widget d'écran d'accueil
 - **Outils réseau** : ping, ports, DNS, connexion Wi-Fi, réveil à distance
 - **Envoi vers un téléphone par QR code** : le destinataire scanne et reçoit les fichiers par le Wi-Fi (avec Fichiers 6b : dossier « Téléchargements/Fichiers 6b reçus » ; sans l'appli ou sur iPhone : page de téléchargement). Adresse secrète à usage unique (jeton 128 bits), seuls les fichiers choisis sont visibles, arrêt automatique après 15 min d'inactivité
 - **Partage Wi-Fi vers PC** : récupérez (et déposez) des fichiers du téléphone depuis le navigateur d'un ordinateur, sans câble ni logiciel
@@ -296,6 +312,8 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 - ⚠️ Avertissement clair pour les protocoles non chiffrés (FTP, WebDAV en http://)
 - 🧾 **Journal d'erreurs 100 % local** : aucun envoi automatique, le rapport n'est transmis que si vous le décidez, après l'avoir lu
 - 🦠 **Vérification VirusTotal** : seule l'empreinte SHA-256 du fichier est consultée, le fichier n'est jamais envoyé
+- 📉 **Latence en continu** : un ping par seconde vers votre box et vers `1.1.1.1` (résolveur public de Cloudflare), uniquement pendant que la mesure tourne
+- 👁️ **Journal de surveillance, historique des débits, carte de couverture, noms des appareils** : conservés dans l'espace privé de l'appli, jamais envoyés. Le journal demande l'autorisation « Position » pour noter le nom du réseau et la borne (exigence d'Android) ; la position elle-même n'est jamais lue
 - ⚡ **Test de débit** : mesure vers `speed.cloudflare.com`, uniquement quand vous touchez *Lancer le test* ; aucun fichier ni identifiant n'est envoyé, seulement des données de remplissage. Le diagnostic Wi-Fi ouvre une connexion à `github.com` pour vérifier l'accès à Internet
 - 📦 **Mises à jour vérifiées** : empreinte SHA-256 et certificat de signature contrôlés avant chaque installation
 - Google Drive : connexion officielle via les services Google ; aucun mot de passe ne transite par l'application
@@ -348,7 +366,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.2.0 : `b3ea3309f1faa5476acc0062b0816dada0d6bf453cea3aa3158a3511b09a3b11`
+- Empreinte SHA-256 de l'APK 2.3.0 : `007b3ac2a8710a690db03b8e29d1247876b07c61d7d70930e4f02303e2537d78`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
