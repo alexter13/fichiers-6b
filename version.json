@@ -1,8 +1,8 @@
 {
-  "version": "2.3.0",
+  "version": "2.5.0",
   "apk": "Fichiers6b.apk",
-  "url": "https://github.com/alexter13/fichiers-6b/releases/download/v2.3.0/Fichiers6b.apk",
-  "size": 9009307,
-  "sha256": "007b3ac2a8710a690db03b8e29d1247876b07c61d7d70930e4f02303e2537d78",
-  "notes": "- Sécurité : repère une borne d'une autre origine qui émet votre réseau.\n- Journal de surveillance : coupures, changements de borne, signal faible et pertes d'Internet, notés avec l'heure.\n- Débit interne vers un de vos serveurs, historique des débits, latence en continu.\n- Carte de couverture : vos mesures posées sur une photo ou un plan.\n- Compte rendu PDF, noms personnalisés des appareils, widget Wi-Fi pour l'écran d'accueil."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/9774d45e0c21d3ddf5685e0ffc5afe3df1a0d0cc/Fichiers6b.apk",
+  "size": 9157483,
+  "sha256": "22f45bb5643b717f4ccbb6ad8aa1234a8b119595d6de2b6e26a14a3327a61d24",
+  "notes": "- Outils réseau : sous-réseaux, lecture de certificats, contrôle de la messagerie d'un domaine, trace de route, lecture SNMP, QR code Wi-Fi.\n- Proxy : la connexion du téléphone pour un PC relié en USB ou point d'accès (SOCKS5 et HTTP), démarrage automatique, tuile des Réglages rapides.\n- Commandes SSH rapides sur vos serveurs SFTP, avec favoris.\n- Surveillance de serveurs : notification si un service tombe ou si un certificat arrive à échéance.\n- Dossier d'audit en PDF, et export des réglages étendu à ces nouveaux outils."
 }
