@@ -10,13 +10,36 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers 6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.3.0**) · Android 8.0 ou plus récent · 8,6 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/releases)*
+*Lien direct, toujours la dernière version (actuellement **2.5.0**) · Android 8.0 ou plus récent · 8,7 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.3.0
+## 🆕 Nouveautés de la version 2.5.0
+
+**Une boîte à outils pour qui administre un réseau**, en plus de l'explorateur. Tout se trouve sur l'Accueil et dans le menu.
+
+**Outils réseau** (Accueil → *Outils réseau*) :
+
+- 🧮 **Sous-réseaux** : adresse du réseau, masque, première et dernière adresse, découpage en sous-réseaux égaux ou à masques variables, en IPv4 et IPv6
+- 🔏 **Certificat** : lit le certificat présenté par un serveur (HTTPS, LDAPS, Bureau à distance, SMTP…) : validité, noms couverts, chaîne, anciennes versions de TLS encore acceptées. Ouvre aussi les fichiers `.cer`, `.pem`, `.pfx`… depuis l'explorateur
+- ✉️ **Messagerie** : contrôle la protection d'un domaine contre l'usurpation (SPF, DKIM, DMARC, MTA-STS), avec la correction à apporter
+- 🛤️ **Route** : les étapes entre le téléphone et un serveur, avec le temps de réponse de chacune
+- 📟 **SNMP** : nom, description, durée de marche et **état de chaque port** d'un commutateur, d'un NAS ou d'un onduleur (SNMP v1 et v2c, lecture seule)
+- 📶 **QR code Wi-Fi** : un code à scanner pour donner l'accès à un réseau sans dicter le mot de passe
+
+**Nouveaux écrans** :
+
+- 🔀 **Proxy (partage de connexion)** : un PC relié au téléphone par câble USB, point d'accès ou Bluetooth sort sur Internet **par la connexion du téléphone**. Proxy SOCKS5 (pour sing-box : configuration et QR code fournis) et **proxy HTTP** (pour un navigateur ou un logiciel, sans rien installer). Le proxy peut **démarrer seul** dès que le partage de connexion est activé, et une **tuile des Réglages rapides** le lance sans ouvrir l'appli
+- ⌨️ **Commandes SSH** : sur un serveur déjà enregistré en SFTP, lancez une commande et lisez sa sortie. Favoris prêts à l'emploi (`df -h`, `uptime`, `qm list`…), modifiables
+- 🩺 **Surveillance de serveurs** : une liste d'adresses, de ports et de certificats vérifiés toutes les 15 minutes environ. **Notification** quand un service tombe, quand il revient, et quand un certificat expire dans moins de 30 jours
+- 📑 **Dossier d'audit (PDF)** : un seul document réunit la découverte du réseau et son audit, l'analyse Wi-Fi, les certificats, la messagerie et les équipements lus en SNMP, avec **page de garde** (client, date, auditeur, logo) et synthèse des constats classés par gravité
+- 💾 **Export des réglages plus complet** : l'export de configuration et *Changer de téléphone* emportent aussi les réglages du proxy, les noms donnés aux appareils, l'historique des débits, le journal Wi-Fi, la carte de couverture, la surveillance et les favoris SSH
+
+> **À savoir.** Android n'autorise pas une vérification en arrière-plan plus fréquente que toutes les 15 minutes, et l'espace encore quand le téléphone est en veille prolongée : une alerte peut arriver avec retard. Le proxy ne démarre seul que s'il a d'abord été mis en veille (bouton *Démarrer* ou tuile) ; après un redémarrage du téléphone, un appui sur la tuile suffit. Le dossier d'audit reprend les relevés faits depuis l'ouverture de l'appli : préparez-le avant de la fermer. SNMP v3 n'est pas pris en charge.
+
+### Version 2.3.0
 
 **Neuf ajouts autour du réseau** (Accueil → *Analyse Wi-Fi*, onglets *Sécurité* et *Outils*) :
 
@@ -249,7 +272,11 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **Découverte du réseau** : détection automatique des NAS et serveurs du Wi-Fi (SMB, SFTP, FTP, WebDAV) et **liste des partages** d'un serveur, connexion pré-remplie en un geste
 - **Audit de sécurité** des appareils détectés (une vingtaine de vérifications, rapport Markdown à partager ou enregistrer)
 - **Analyse Wi-Fi** : réseaux à portée (2,4 / 5 / 6 GHz) avec fabricant et distance théorique, occupation et note des canaux, canal conseillé, cadran et suivi du signal, relevé et carte de couverture, évolution de toutes les bornes, constats de sécurité et bornes suspectes, diagnostic de la connexion, test de débit, débit interne, historique des débits, latence en continu, recherche de borne, journal de surveillance, compte rendu PDF et relevé CSV, widget d'écran d'accueil
-- **Outils réseau** : ping, ports, DNS, connexion Wi-Fi, réveil à distance
+- **Outils réseau** : ping, ports, DNS, connexion Wi-Fi et QR code Wi-Fi, réveil à distance, calcul de sous-réseaux, lecture de certificats, contrôle de la messagerie d'un domaine (SPF, DKIM, DMARC), trace de route, lecture SNMP
+- **Proxy SOCKS5 et HTTP** : la connexion du téléphone pour un PC relié en USB, point d'accès ou Bluetooth ; démarrage automatique avec le partage de connexion, tuile des Réglages rapides
+- **Commandes SSH** sur les serveurs enregistrés en SFTP, avec favoris
+- **Surveillance de serveurs** : ping, port et échéance de certificat, avec notifications
+- **Dossier d'audit en PDF** : page de garde, synthèse des constats et tous les relevés réunis
 - **Envoi vers un téléphone par QR code** : le destinataire scanne et reçoit les fichiers par le Wi-Fi (avec Fichiers 6b : dossier « Téléchargements/Fichiers 6b reçus » ; sans l'appli ou sur iPhone : page de téléchargement). Adresse secrète à usage unique (jeton 128 bits), seuls les fichiers choisis sont visibles, arrêt automatique après 15 min d'inactivité
 - **Partage Wi-Fi vers PC** : récupérez (et déposez) des fichiers du téléphone depuis le navigateur d'un ordinateur, sans câble ni logiciel
 - Copier et déplacer **entre tous les emplacements** : téléphone ↔ Drive ↔ Nextcloud ↔ NAS ↔ serveur
@@ -287,7 +314,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 ### 🔗 Intégration Android
 - Sert de **sélecteur de fichiers** pour les autres applications
 - Reçoit les fichiers **partagés** depuis n'importe quelle application
-- **Tuiles des réglages rapides** et **raccourcis** de l'icône (Recevoir par QR, Partage Wi-Fi, Coffre-fort, Outils réseau)
+- **Tuiles des réglages rapides** (Recevoir par QR, Partage Wi-Fi, Coffre-fort, Proxy) et **raccourcis** de l'icône (Recevoir par QR, Partage Wi-Fi, Coffre-fort, Outils réseau)
 
 ---
 
@@ -315,6 +342,8 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 - 📉 **Latence en continu** : un ping par seconde vers votre box et vers `1.1.1.1` (résolveur public de Cloudflare), uniquement pendant que la mesure tourne
 - 👁️ **Journal de surveillance, historique des débits, carte de couverture, noms des appareils** : conservés dans l'espace privé de l'appli, jamais envoyés. Le journal demande l'autorisation « Position » pour noter le nom du réseau et la borne (exigence d'Android) ; la position elle-même n'est jamais lue
 - ⚡ **Test de débit** : mesure vers `speed.cloudflare.com`, uniquement quand vous touchez *Lancer le test* ; aucun fichier ni identifiant n'est envoyé, seulement des données de remplissage. Le diagnostic Wi-Fi ouvre une connexion à `github.com` pour vérifier l'accès à Internet
+- 🩺 **Surveillance de serveurs, commandes SSH, lecture SNMP, certificats, messagerie** : l'appli ne contacte que les adresses que vous indiquez (et le serveur DNS choisi pour le contrôle de messagerie). La communauté SNMP n'est pas enregistrée ; les commandes SSH emploient les identifiants de la connexion SFTP, chiffrés comme les autres
+- 🔀 **Proxy** : le trafic du PC relié traverse le téléphone sans être lu ni enregistré ; par défaut le proxy n'écoute que sur le lien vers le PC, et un identifiant peut être exigé
 - 📦 **Mises à jour vérifiées** : empreinte SHA-256 et certificat de signature contrôlés avant chaque installation
 - Google Drive : connexion officielle via les services Google ; aucun mot de passe ne transite par l'application
 
@@ -340,7 +369,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 **L'appli ne me propose pas une mise à jour qui vient de sortir ?** GitHub met jusqu'à 5 minutes à diffuser une nouvelle version. Depuis la 2.1.1, l'appli vérifie à chaque ouverture ; *Réglages → Mises à jour* indique quand elle l'a fait pour la dernière fois et ce qu'elle a trouvé. Les versions 2.1.0 et précédentes ne vérifiaient qu'une fois toutes les 12 heures : touchez *Réglages → Rechercher une mise à jour maintenant*.
 
-**Où trouver une ancienne version ?** Sur la page [Releases](https://github.com/alexter13/fichiers-6b/releases) : chaque version y garde son APK, ses notes et son empreinte.
+**Où trouver une ancienne version ?** Dans l'[historique du fichier `Fichiers6b.apk`](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk) : chaque version publiée y a sa ligne, avec son APK. Les versions jusqu'à la 2.0.2 sont aussi sur la page [Releases](https://github.com/alexter13/fichiers-6b/releases).
 
 **Pourquoi un PDF n'est-il pas partagé « sans métadonnées » ?** Il est protégé par un mot de passe ou chiffré : ses informations ne peuvent pas être retirées sans le mot de passe du propriétaire. Plutôt que de l'envoyer tel quel à votre insu, l'appli refuse et vous laisse choisir le partage normal.
 
@@ -366,7 +395,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.3.0 : `007b3ac2a8710a690db03b8e29d1247876b07c61d7d70930e4f02303e2537d78`
+- Empreinte SHA-256 de l'APK 2.5.0 : `22f45bb5643b717f4ccbb6ad8aa1234a8b119595d6de2b6e26a14a3327a61d24`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
