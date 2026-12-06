@@ -1,8 +1,8 @@
 {
-  "version": "2.6.1",
+  "version": "2.7.0",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/5cd11f2f33783d061cfd7f962ada1343ff0420a9/Fichiers6b.apk",
-  "size": 9175751,
-  "sha256": "c3dd6d57bf358d1b01da965d654d24ade240a346ba10896ba039bfff4bbf053a",
-  "notes": "- Cache des applis : nettoyage plus rapide par les Réglages, durée estimée et temps restant affichés, choix rapide des applis de plus de 50 Mo.\n- Cache des applis : correction d'un risque de vider deux fois l'appli précédente quand les Réglages tardent à changer de page.\n- Cache des applis : marche à suivre affichée quand Android bloque l'accès aux données d'utilisation (« paramètres restreints »)."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/ef872ca700bc36aab0f5afd759473d843bbf357a/Fichiers6b.apk",
+  "size": 10088821,
+  "sha256": "9ff964989dca286e69da89628e211887071ff5b64f4e04a6df716f8184713dd5",
+  "notes": "- Terminal SSH, Telnet et console série par câble USB, sessions en onglets.\n- Sauvegarde quotidienne des configurations des commutateurs et pare-feu (Comware, Cisco, Aruba, FortiGate, MikroTik, pfSense...), avec comparaison des versions.\n- Surveillance : pages web, noms DNS et valeurs SNMP, disponibilité sur 24 h et 7 jours, widget d'écran d'accueil.\n- Réception syslog : les journaux des équipements du réseau arrivent sur le téléphone.\n- Vérification de site web (HTTPS, en-têtes, cookies, TLS, nom de domaine), nouveau chapitre du dossier d'audit.\n- Appareils Bluetooth à proximité et localisateurs (AirTag, SmartTag, Tile...), nouveau chapitre du dossier d'audit.\n- Fichiers techniques : vue hexadécimale et type réel, tableaux CSV, arborescence JSON, bases SQLite, comparaison de deux fichiers.\n- Serveur SFTP : le téléphone partage un dossier avec WinSCP ou FileZilla sur le réseau local.\n- Cache des applis : nettoyage automatique avec Shizuku, libellés des Réglages Samsung, Huawei, Oppo, OnePlus et Realme ajoutés."
 }
