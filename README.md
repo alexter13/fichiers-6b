@@ -10,13 +10,23 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.1**) · Android 8.0 ou plus récent · 9,7 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.2**) · Android 8.0 ou plus récent · 9,7 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.1
+## 🆕 Nouveautés de la version 2.7.2
+
+**🗂️ Doublons entièrement revus** (Accueil → *Doublons*) : un nouvel écran qui trouve les **fichiers** identiques, même sous un autre nom, et les **dossiers** copiés en double (« Photos 2023 » et sa copie de sauvegarde, par exemple ; seul le dossier le plus haut est signalé, pas chacun de ses sous-dossiers).
+
+- ⚡ **Plus rapide** : seuls les fichiers de même taille sont comparés, d'abord par leur début et leur fin, puis par leur empreinte complète ; les empreintes sont gardées, un nouvel examen ne relit que les fichiers modifiés
+- 📊 **Place récupérable** affichée, groupes rangés par place gagnée, onglets Fichiers et Dossiers, miniatures des photos
+- ✅ **La bonne copie est gardée** : par défaut celle du meilleur emplacement (DCIM, Pictures, Documents avant Download, WhatsApp ou Telegram), ou la plus ancienne, ou la plus récente ; un geste suffit pour changer, et l'appli garde toujours au moins un exemplaire
+- 🗑️ **Suppression groupée** des copies cochées, avec la confirmation habituelle et la corbeille
+- 📁 **Où chercher** : stockage interne, carte SD, ou n'importe quel dossier (⋮ → *Chercher les doublons ici*) ; réglages : taille minimale, dossiers, fichiers cachés
+
+### Version 2.7.1
 
 **📖 Guide des fonctionnalités** (menu ☰ ou Accueil → *Guide*) : les 58 fonctions de l'appli, chacune expliquée dans une fiche (à quoi elle sert, comment faire pas à pas, où la trouver, astuce), rangées en 8 rubriques. Une recherche retrouve la bonne fiche (« reseau » trouve « réseau », « winscp » mène au serveur SFTP), le filtre **Nouveautés** montre les fonctions de la version, et le bouton **Ouvrir** mène directement à l'outil.
 
@@ -334,7 +344,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **Analyse d'un APK** : signataire, autorisations sensibles, cohérence avec l'appli installée
 - **Recherche** dans tous les sous-dossiers, avec jokers `*` `?` et recherche dans le contenu des fichiers texte
 - **Gros fichiers** : les 200 fichiers qui prennent le plus de place
-- **Doublons** : détection des fichiers identiques pour libérer de l'espace
+- **Doublons** : fichiers identiques et dossiers copiés en double, place récupérable, copie gardée au meilleur emplacement, suppression groupée vers la corbeille
 - **Applications installées** : sauvegarder l'APK, partager, désinstaller
 - **Fichiers techniques** : vue hexadécimale avec recherche, type réel reconnu au contenu (extension trompeuse signalée), tableaux CSV / TSV, arborescence JSON, bases SQLite en lecture seule, comparaison de deux fichiers texte
 
@@ -508,7 +518,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.1 : `f701964b0a6db184cb1c990c4e5b3c74cdccd0058e1d76c8ec12cc5f828a1740`
+- Empreinte SHA-256 de l'APK 2.7.2 : `af0fec1e69782f3b27a15aa46715fed223195b6a40e1b1e37e42b3f629cd818c`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
