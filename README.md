@@ -1,22 +1,41 @@
 <div align="center">
 
-# 📁 Fichiers 6b
+# 📁 Fichiers-toolbox-6b
 
-### L'explorateur de fichiers Android **100 % sans publicité**
+### L'explorateur de fichiers et la boîte à outils réseau Android **100 % sans publicité**
 
 **🚫 Aucune publicité · 🚫 Aucun pistage · 🚫 Aucun compte à créer · 🚫 Aucun abonnement**
 
 Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](https://www.6bernova.fun)
 
-### 👉 [Télécharger Fichiers 6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
+### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.5.0**) · Android 8.0 ou plus récent · 8,7 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.6.0**) · Android 8.0 ou plus récent · 8,8 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.5.0
+## 🆕 Nouveautés de la version 2.6.0
+
+**Nouveau nom : Fichiers-toolbox-6b.** L'appli fait désormais bien plus qu'explorer des fichiers, son nom le dit. La mise à jour s'installe par-dessus l'ancienne version : réglages, connexions, coffre-fort et sauvegardes sont conservés, et les dossiers gardent leur nom (*Documents/Fichiers 6b*, *Téléchargements/Fichiers 6b reçus*).
+
+**Cache des applis** (Accueil ou menu → *Cache des applis*) :
+
+- 🧽 La **place prise par le cache de chaque application**, de la plus gourmande à la plus légère, avec le total
+- ☑️ Cochez celles à nettoyer (vos choix sont retenus), puis **un seul bouton** vide leur cache ; la place libérée s'affiche à la fin
+- 🛡️ Seul le **cache** est vidé : ni comptes, ni données, ni réglages des applis. Le nettoyage passe par la fiche de chaque appli dans les Réglages, refuse toute confirmation qui parlerait d'effacer des données, et s'arrête d'un appui
+- ⚙️ À activer une fois : l'*accès aux données d'utilisation* (pour lire les tailles), puis le service d'accessibilité *Fichiers-toolbox-6b : nettoyage du cache* ; avec Shizuku démarré, le nettoyage se fait directement, sans parcourir les Réglages
+
+**Analyse Wi-Fi** :
+
+- 📡 **Réseaux « à 0 dBm »** : Android garde parfois dans sa liste des réseaux dont il n'a pas mesuré le signal et les donne à 0 dBm, une valeur impossible. L'appli les présentait comme « excellents » et à « 0 m ». Ils sont maintenant marqués *non mesuré*, en gris et en fin de liste, et ne faussent plus la note des canaux
+- 🏠 Un **réseau masqué** émis par le même boîtier qu'un réseau nommé est signalé (« même boîtier que … ») : les box diffusent souvent de tels réseaux pour leurs répéteurs
+- 🔄 **Bouton Actualiser** : un nouveau balayage à la demande. Android n'en accepte que 4 par période de 2 minutes ; au-delà, l'appli indique dans combien de secondes réessayer
+
+> **À savoir.** Le nettoyage par accessibilité lit les écrans des Réglages tels que les affichent Android d'origine et Xiaomi (MIUI, HyperOS) ; sur d'autres marques, une appli dont l'écran n'est pas reconnu est comptée en échec, sans rien toucher. Sur Android 13 et plus, une appli installée hors Play Store doit d'abord recevoir l'autorisation *Paramètres restreints* (fiche de l'appli → ⋮) pour que son service d'accessibilité puisse être activé.
+
+### Version 2.5.0
 
 **Une boîte à outils pour qui administre un réseau**, en plus de l'explorateur. Tout se trouve sur l'Accueil et dans le menu.
 
@@ -76,7 +95,7 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 **La mise à jour est vérifiée à chaque ouverture de l'appli :**
 
-- 🔄 **À chaque ouverture** (démarrage, ou retour dans l'appli), Fichiers 6b regarde si une version plus récente est publiée. Jusqu'à la 2.1.0, il ne le faisait qu'au démarrage complet et au plus une fois toutes les 12 heures : une version publiée entre-temps n'était pas vue
+- 🔄 **À chaque ouverture** (démarrage, ou retour dans l'appli), Fichiers-toolbox-6b regarde si une version plus récente est publiée. Jusqu'à la 2.1.0, il ne le faisait qu'au démarrage complet et au plus une fois toutes les 12 heures : une version publiée entre-temps n'était pas vue
 - 📶 **Une vérification qui échoue ne bloque plus rien** : sans réseau au moment de l'ouverture, l'ouverture suivante réessaie
 - ⏳ **« Plus tard »** : la proposition revient au prochain démarrage de l'appli, ou quand vous y revenez après plus de 10 minutes ; *Réglages → Rechercher une mise à jour maintenant* la repropose à tout moment
 - 🪟 La fenêtre « Mise à jour disponible » **n'interrompt plus** une boîte de dialogue ouverte ni une copie en cours : elle attend que la place soit libre
@@ -127,7 +146,7 @@ Corrections de la sauvegarde du téléphone, trouvées en revérifiant la 2.0 de
 
 - 💾 **Sauvegarde complète du téléphone** (Accueil → *Sauvegarde du téléphone*) vers **Google Drive**, votre NAS (SMB), un serveur SFTP / FTPS ou WebDAV (Nextcloud...) : dossiers choisis (appareil photo, images, documents, enregistrements, WhatsApp...), **connexions, favoris et réglages**, **coffre-fort**. Configuration et coffre partent **chiffrés par votre mot de passe** (AES-256)
 - 🔁 **Seules les nouveautés sont envoyées**, automatiquement chaque jour ou chaque semaine (en Wi-Fi, pendant la charge si vous le souhaitez), ou à la demande. Rien n'est jamais effacé de la sauvegarde
-- 📲 **Restauration sur un autre téléphone** : ouvrez le dossier de la sauvegarde dans Fichiers 6b, un bandeau **« Restaurer »** apparaît. Chaque fichier retrouve son dossier et **sa date d'origine** (galerie dans le bon ordre) ; rien de ce qui est déjà sur le téléphone n'est écrasé ; connexions et coffre-fort sont réimportés avec le mot de passe
+- 📲 **Restauration sur un autre téléphone** : ouvrez le dossier de la sauvegarde dans Fichiers-toolbox-6b, un bandeau **« Restaurer »** apparaît. Chaque fichier retrouve son dossier et **sa date d'origine** (galerie dans le bon ordre) ; rien de ce qui est déjà sur le téléphone n'est écrasé ; connexions et coffre-fort sont réimportés avec le mot de passe
 - 🕒 **Dates conservées en SMB et FTPS** : les fichiers envoyés vers un NAS ou un serveur FTPS (sauvegardes automatiques comprises) gardent désormais leur date de modification
 - ☁️ Google Drive : si l'autorisation expire (7 jours tant que l'appli est en test chez Google), la sauvegarde se met en pause et repart d'elle-même dès que vous touchez « Renouveler »
 
@@ -164,7 +183,7 @@ Corrections de la sauvegarde du téléphone, trouvées en revérifiant la 2.0 de
 
 - 🎬 **Vidéos et musiques du NAS lues en continu** (SMB, SFTP, FTPS, WebDAV, Google Drive, coffre-fort) : lecture immédiate et avance rapide, sans télécharger le fichier
 - 🖼️ **Miniatures des photos du NAS, de Nextcloud ou du serveur SFTP**, gardées en cache (150 Mo max)
-- ✏️ **Modifier un fichier du serveur avec Word, Excel ou toute autre appli** : à votre retour, Fichiers 6b propose de renvoyer la nouvelle version (sans jamais écraser une version modifiée entre-temps sur le serveur)
+- ✏️ **Modifier un fichier du serveur avec Word, Excel ou toute autre appli** : à votre retour, Fichiers-toolbox-6b propose de renvoyer la nouvelle version (sans jamais écraser une version modifiée entre-temps sur le serveur)
 - 📂 **Accès à `Android/data` et `Android/obb` sans root** grâce à Shizuku (sauvegardes de jeux, fichiers d'applications)
 - 📡 **Détection du réseau local améliorée** : noms des PC et NAS (NetBIOS et Bonjour/mDNS), box identifiée, type d'appareil reconnu (NAS, Proxmox, PC Windows, Mac, imprimante, serveur Linux...), accès direct à l'interface d'administration, balayage beaucoup plus rapide
 - 🔋 **Sauvegardes fiables sur Xiaomi, Huawei, Samsung, Oppo, Vivo** : détection de l'économie de batterie et accès direct aux bons réglages
@@ -196,7 +215,7 @@ Corrections de la sauvegarde du téléphone, trouvées en revérifiant la 2.0 de
 
 La plupart des explorateurs de fichiers gratuits du Play Store se financent par la publicité : bannières, vidéos plein écran, fenêtres surgissantes, et souvent des traqueurs qui analysent votre utilisation.
 
-**Fichiers 6b n'en contient aucun :**
+**Fichiers-toolbox-6b n'en contient aucun :**
 
 - ❌ **Aucune publicité** : ni bannière, ni vidéo, ni pop-up, ni « version Pro » pour les retirer
 - ❌ **Aucun traqueur ni statistique** : aucune bibliothèque d'analyse (Google Analytics, Firebase, Facebook SDK…) n'est intégrée
@@ -208,7 +227,7 @@ La plupart des explorateurs de fichiers gratuits du Play Store se financent par 
 
 ## 📥 Installation
 
-1. Sur le téléphone, touchez **[Télécharger Fichiers 6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk)** : le fichier `Fichiers6b.apk` se télécharge.
+1. Sur le téléphone, touchez **[Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk)** : le fichier `Fichiers6b.apk` se télécharge.
 2. Ouvrez le fichier téléchargé (notification ou dossier **Téléchargements**).
 3. Si Android le demande, autorisez votre navigateur à **installer des applications inconnues**, puis revenez en arrière et touchez **Installer**.
 4. Si **Google Play Protect** affiche un avertissement (normal pour une application hors Play Store) : touchez **Plus de détails** → **Installer quand même**.
@@ -271,13 +290,13 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **FTPS / FTP**
 - **Découverte du réseau** : détection automatique des NAS et serveurs du Wi-Fi (SMB, SFTP, FTP, WebDAV) et **liste des partages** d'un serveur, connexion pré-remplie en un geste
 - **Audit de sécurité** des appareils détectés (une vingtaine de vérifications, rapport Markdown à partager ou enregistrer)
-- **Analyse Wi-Fi** : réseaux à portée (2,4 / 5 / 6 GHz) avec fabricant et distance théorique, occupation et note des canaux, canal conseillé, cadran et suivi du signal, relevé et carte de couverture, évolution de toutes les bornes, constats de sécurité et bornes suspectes, diagnostic de la connexion, test de débit, débit interne, historique des débits, latence en continu, recherche de borne, journal de surveillance, compte rendu PDF et relevé CSV, widget d'écran d'accueil
+- **Analyse Wi-Fi** : réseaux à portée (2,4 / 5 / 6 GHz) avec fabricant et distance théorique, occupation et note des canaux, canal conseillé, cadran et suivi du signal, relevé et carte de couverture, évolution de toutes les bornes, constats de sécurité et bornes suspectes, diagnostic de la connexion, test de débit, débit interne, historique des débits, latence en continu, recherche de borne, journal de surveillance, compte rendu PDF et relevé CSV, widget d'écran d'accueil, actualisation à la demande ; les réseaux dont Android ne donne pas le signal sont signalés comme tels
 - **Outils réseau** : ping, ports, DNS, connexion Wi-Fi et QR code Wi-Fi, réveil à distance, calcul de sous-réseaux, lecture de certificats, contrôle de la messagerie d'un domaine (SPF, DKIM, DMARC), trace de route, lecture SNMP
 - **Proxy SOCKS5 et HTTP** : la connexion du téléphone pour un PC relié en USB, point d'accès ou Bluetooth ; démarrage automatique avec le partage de connexion, tuile des Réglages rapides
 - **Commandes SSH** sur les serveurs enregistrés en SFTP, avec favoris
 - **Surveillance de serveurs** : ping, port et échéance de certificat, avec notifications
 - **Dossier d'audit en PDF** : page de garde, synthèse des constats et tous les relevés réunis
-- **Envoi vers un téléphone par QR code** : le destinataire scanne et reçoit les fichiers par le Wi-Fi (avec Fichiers 6b : dossier « Téléchargements/Fichiers 6b reçus » ; sans l'appli ou sur iPhone : page de téléchargement). Adresse secrète à usage unique (jeton 128 bits), seuls les fichiers choisis sont visibles, arrêt automatique après 15 min d'inactivité
+- **Envoi vers un téléphone par QR code** : le destinataire scanne et reçoit les fichiers par le Wi-Fi (avec Fichiers-toolbox-6b : dossier « Téléchargements/Fichiers 6b reçus » ; sans l'appli ou sur iPhone : page de téléchargement). Adresse secrète à usage unique (jeton 128 bits), seuls les fichiers choisis sont visibles, arrêt automatique après 15 min d'inactivité
 - **Partage Wi-Fi vers PC** : récupérez (et déposez) des fichiers du téléphone depuis le navigateur d'un ordinateur, sans câble ni logiciel
 - Copier et déplacer **entre tous les emplacements** : téléphone ↔ Drive ↔ Nextcloud ↔ NAS ↔ serveur
 
@@ -289,6 +308,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **Libérer de l'espace** (option désactivée par défaut, confirmation demandée) : retire du téléphone les fichiers sauvegardés depuis plus de 30, 90, 180 ou 365 jours, seulement s'ils sont inchangés depuis l'envoi et présents sur le serveur avec la même taille (vérifié juste avant ; au moindre doute, le fichier est gardé)
 
 ### 🧹 Nettoyeur
+- **Cache des applis** : taille du cache de chaque application et nettoyage des applis cochées en une fois (service d'accessibilité ou Shizuku), sans toucher à leurs données
 - Dossiers vides, caches de miniatures (`.thumbnails`), fichiers temporaires et téléchargements interrompus, verrous Office, `Thumbs.db`
 - APK dont l'application est déjà installée, anciens gros téléchargements (à vérifier, non cochés par défaut)
 - Aperçu détaillé avant de nettoyer ; APK et téléchargements passent par la corbeille
@@ -301,7 +321,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **Rangement automatique** par règles (tri par type, déplacement, corbeille des fichiers anciens)
 
 ### 📂 Android/data et Android/obb (Shizuku)
-- Depuis Android 11, ces dossiers sont interdits à tous les explorateurs ; avec l'application gratuite **Shizuku** (démarrée par le débogage sans fil, sans root), Fichiers 6b peut les parcourir, copier et modifier
+- Depuis Android 11, ces dossiers sont interdits à tous les explorateurs ; avec l'application gratuite **Shizuku** (démarrée par le débogage sans fil, sans root), Fichiers-toolbox-6b peut les parcourir, copier et modifier
 - Parcours guidé : installation, démarrage, autorisation
 
 ### 📊 Analyse du stockage
@@ -324,7 +344,7 @@ La connexion à Google Drive est réservée aux comptes Gmail autorisés par l'�
 
 À la première connexion, Google affiche « Google n'a pas validé cette application » : touchez **Continuer**. Toutes les autres fonctions marchent sans aucune inscription.
 
-Tant que l'application est en test chez Google, **l'autorisation expire au bout de 7 jours**. Fichiers 6b vous prévient la veille, met les sauvegardes Drive en pause si elle a expiré et propose **« Renouveler »** (accueil ou notification) : un geste suffit, les sauvegardes reprennent aussitôt.
+Tant que l'application est en test chez Google, **l'autorisation expire au bout de 7 jours**. Fichiers-toolbox-6b vous prévient la veille, met les sauvegardes Drive en pause si elle a expiré et propose **« Renouveler »** (accueil ou notification) : un geste suffit, les sauvegardes reprennent aussitôt.
 
 ---
 
@@ -344,6 +364,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 - ⚡ **Test de débit** : mesure vers `speed.cloudflare.com`, uniquement quand vous touchez *Lancer le test* ; aucun fichier ni identifiant n'est envoyé, seulement des données de remplissage. Le diagnostic Wi-Fi ouvre une connexion à `github.com` pour vérifier l'accès à Internet
 - 🩺 **Surveillance de serveurs, commandes SSH, lecture SNMP, certificats, messagerie** : l'appli ne contacte que les adresses que vous indiquez (et le serveur DNS choisi pour le contrôle de messagerie). La communauté SNMP n'est pas enregistrée ; les commandes SSH emploient les identifiants de la connexion SFTP, chiffrés comme les autres
 - 🔀 **Proxy** : le trafic du PC relié traverse le téléphone sans être lu ni enregistré ; par défaut le proxy n'écoute que sur le lien vers le PC, et un identifiant peut être exigé
+- 🧽 **Cache des applis** : l'*accès aux données d'utilisation* ne sert qu'à lire la taille du cache de chaque appli. Le service d'accessibilité ne regarde que les écrans des Réglages, et seulement pendant un nettoyage que vous lancez ; il ne lit rien d'autre, ne saisit rien et n'envoie rien
 - 📦 **Mises à jour vérifiées** : empreinte SHA-256 et certificat de signature contrôlés avant chaque installation
 - Google Drive : connexion officielle via les services Google ; aucun mot de passe ne transite par l'application
 
@@ -359,13 +380,13 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 **Pourquoi ce n'est pas sur le Play Store ?** L'application est distribuée directement par son éditeur. Les mises à jour sont intégrées à l'application.
 
-**Puis-je voir le dossier `Android/data` ?** Android le réserve au système depuis la version 11, pour tous les explorateurs. Fichiers 6b y accède quand même grâce à Shizuku (voir ci-dessous), sans rooter le téléphone.
+**Puis-je voir le dossier `Android/data` ?** Android le réserve au système depuis la version 11, pour tous les explorateurs. Fichiers-toolbox-6b y accède quand même grâce à Shizuku (voir ci-dessous), sans rooter le téléphone.
 
 **Comment changer de téléphone ?** Deux façons. Les deux téléphones côte à côte : sur l'ancien, Accueil → *Changer de téléphone* ; sur le nouveau, *Recevoir (QR)* et scannez le code (même Wi-Fi, sans Internet). Ou à distance : *Sauvegarde du téléphone* vers Google Drive ou votre NAS, puis sur le nouveau téléphone ouvrez le dossier de la sauvegarde et touchez « Restaurer ». Dans les deux cas, chaque fichier retrouve son dossier et sa date.
 
-**La sauvegarde du téléphone remplace-t-elle celle de Google ?** Non, elle la complète : Android ne permet à aucune application de copier les données internes des autres applis (conversations, SMS, contacts). La sauvegarde Google du téléphone s'en charge ; Fichiers 6b sauvegarde vos fichiers (photos, documents, médias WhatsApp...), ses propres réglages et le coffre-fort, là où vous le choisissez.
+**La sauvegarde du téléphone remplace-t-elle celle de Google ?** Non, elle la complète : Android ne permet à aucune application de copier les données internes des autres applis (conversations, SMS, contacts). La sauvegarde Google du téléphone s'en charge ; Fichiers-toolbox-6b sauvegarde vos fichiers (photos, documents, médias WhatsApp...), ses propres réglages et le coffre-fort, là où vous le choisissez.
 
-**La sauvegarde du téléphone affiche « Suspendue par Android » ?** À partir d'Android 15, le système limite à 6 heures par jour les transferts de données d'une appli en arrière-plan. La sauvegarde continue alors par étapes ; ouvrez Fichiers 6b pour qu'elle reparte à pleine vitesse. Rien n'est perdu : seuls les fichiers manquants sont envoyés (sur Google Drive, même une grosse vidéo reprend où elle s'était arrêtée).
+**La sauvegarde du téléphone affiche « Suspendue par Android » ?** À partir d'Android 15, le système limite à 6 heures par jour les transferts de données d'une appli en arrière-plan. La sauvegarde continue alors par étapes ; ouvrez Fichiers-toolbox-6b pour qu'elle reparte à pleine vitesse. Rien n'est perdu : seuls les fichiers manquants sont envoyés (sur Google Drive, même une grosse vidéo reprend où elle s'était arrêtée).
 
 **L'appli ne me propose pas une mise à jour qui vient de sortir ?** GitHub met jusqu'à 5 minutes à diffuser une nouvelle version. Depuis la 2.1.1, l'appli vérifie à chaque ouverture ; *Réglages → Mises à jour* indique quand elle l'a fait pour la dernière fois et ce qu'elle a trouvé. Les versions 2.1.0 et précédentes ne vérifiaient qu'une fois toutes les 12 heures : touchez *Réglages → Rechercher une mise à jour maintenant*.
 
@@ -373,7 +394,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 **Pourquoi un PDF n'est-il pas partagé « sans métadonnées » ?** Il est protégé par un mot de passe ou chiffré : ses informations ne peuvent pas être retirées sans le mot de passe du propriétaire. Plutôt que de l'envoyer tel quel à votre insu, l'appli refuse et vous laisse choisir le partage normal.
 
-**Comment accéder à Android/data ?** Installez Shizuku, démarrez-le (Options pour les développeurs → Débogage sans fil, l'appli Shizuku guide), puis dans Fichiers 6b : menu → *Android/data (Shizuku)*. À refaire après chaque redémarrage du téléphone (limite d'Android).
+**Comment accéder à Android/data ?** Installez Shizuku, démarrez-le (Options pour les développeurs → Débogage sans fil, l'appli Shizuku guide), puis dans Fichiers-toolbox-6b : menu → *Android/data (Shizuku)*. À refaire après chaque redémarrage du téléphone (limite d'Android).
 
 **Les sauvegardes ne partent pas sur mon Xiaomi / Samsung ?** Ouvrez *Sauvegarde automatique* : un encadré indique si l'économie de batterie bloque l'appli et ouvre directement le bon réglage.
 
@@ -385,7 +406,11 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 **Pourquoi l'appli peut demander la « Position » ?** Uniquement sur l'écran *Analyse Wi-Fi* : Android ne donne la liste des réseaux Wi-Fi voisins, et le nom du réseau connecté, qu'aux applis autorisées à connaître la position exacte, localisation activée. L'appli ne lit jamais votre position, et cette liste ne quitte le téléphone que si vous partagez vous-même le compte rendu. L'onglet « Signal » fonctionne sans cette autorisation.
 
-**La liste des réseaux Wi-Fi ne se met à jour que toutes les 30 secondes ?** C'est une limite d'Android : 4 balayages par période de 2 minutes. Elle se lève dans *Options pour les développeurs → Limitation de la recherche Wi-Fi*. Les appareils connectés aux bornes ne sont pas visibles : il faudrait une carte Wi-Fi en mode moniteur, ce qu'un téléphone ne permet pas.
+**La liste des réseaux Wi-Fi ne se met à jour que toutes les 30 secondes ?** C'est une limite d'Android : 4 balayages par période de 2 minutes. Le bouton *Actualiser* en lance un à la demande, dans cette limite. Elle se lève dans *Options pour les développeurs → Limitation de la recherche Wi-Fi*. Les appareils connectés aux bornes ne sont pas visibles : il faudrait une carte Wi-Fi en mode moniteur, ce qu'un téléphone ne permet pas.
+
+**Un réseau est marqué « non mesuré » ?** Android l'a gardé dans sa liste sans relever son signal, et le donne à 0 dBm, une valeur impossible : un signal reçu est toujours négatif (−30 dBm au mieux, collé à la box). Rien ne dit qu'il est proche. Les réseaux masqués de ce type viennent souvent d'une box voisine, ou de la vôtre (l'appli l'indique quand elle reconnaît le boîtier).
+
+**Pourquoi le nettoyage du cache demande un service d'accessibilité ?** Android ne permet à aucune appli de vider le cache d'une autre. Le service fait à votre place ce que vous feriez à la main : ouvrir la fiche de chaque appli dans les Réglages et toucher *Vider le cache*. Avec Shizuku démarré, il n'est pas nécessaire. Pour l'activer sur Android 13 et plus, autorisez d'abord les *Paramètres restreints* dans la fiche de l'appli (⋮).
 
 **L'audit de sécurité est-il risqué pour mes appareils ?** Non : il ne fait que des lectures (bannières, négociations de protocole, accès invité ou anonyme, communautés SNMP par défaut) et n'essaie aucun mot de passe. N'auditez qu'un réseau qui vous appartient ou pour lequel vous avez une autorisation.
 
@@ -395,11 +420,11 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.5.0 : `22f45bb5643b717f4ccbb6ad8aa1234a8b119595d6de2b6e26a14a3327a61d24`
+- Empreinte SHA-256 de l'APK 2.6.0 : `9ec9edc8596084a3b2239881c4d8b10cf08d951a8da1c68d4a27628ca631b172`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
 
-**Fichiers 6b** · © 2026 [6bernova](https://www.6bernova.fun) · Fait en France 🇫🇷 · **Sans publicité, pour de vrai.**
+**Fichiers-toolbox-6b** · © 2026 [6bernova](https://www.6bernova.fun) · Fait en France 🇫🇷 · **Sans publicité, pour de vrai.**
 
 </div>
