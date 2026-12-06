@@ -10,13 +10,23 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.0**) · Android 8.0 ou plus récent · 9,6 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.1**) · Android 8.0 ou plus récent · 9,7 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.0
+## 🆕 Nouveautés de la version 2.7.1
+
+**📖 Guide des fonctionnalités** (menu ☰ ou Accueil → *Guide*) : les 58 fonctions de l'appli, chacune expliquée dans une fiche (à quoi elle sert, comment faire pas à pas, où la trouver, astuce), rangées en 8 rubriques. Une recherche retrouve la bonne fiche (« reseau » trouve « réseau », « winscp » mène au serveur SFTP), le filtre **Nouveautés** montre les fonctions de la version, et le bouton **Ouvrir** mène directement à l'outil.
+
+- ❓ **Bouton ? dans chaque outil** : sa fiche s'affiche par-dessus l'écran, avec ce qu'il faut autoriser (Wi-Fi, Position, Bluetooth, Shizuku, notifications, batterie…) et son **état en direct** (✓ réglé, ✗ à régler) ; un bouton règle chaque point, et les problèmes fréquents de l'écran suivent
+- 🛠️ **Rubrique Dépannage** : 14 problèmes fréquents et leur solution (serveur qui refuse de démarrer, PC qui ne joint pas le téléphone, aucun journal syslog, interrupteur grisé « paramètres restreints », Shizuku arrêté, recherche Bluetooth ou Wi-Fi vide, service coupé par l'économie de batterie, câble console non reconnu, empreinte de serveur changée…)
+- 📄 **Le guide en PDF** (sommaire, puis une page par rubrique), à partager ou à enregistrer dans Documents ; chaque fiche se partage aussi en texte
+- 🐞 **Correction** : comparer deux fichiers d'un serveur (NAS, SFTP, Drive...) ou du coffre-fort pouvait rester bloqué sur la barre de progression ; les deux fichiers sont maintenant lus directement
+- ℹ️ *À propos* cite les nouveaux composants libres (Apache MINA SSHD, SLF4J) et précise que l'autorisation « Position » sert aussi à la recherche d'appareils Bluetooth
+
+### Version 2.7.0
 
 **La boîte à outils réseau s'agrandit.** Six nouveaux outils ont chacun leur carte sur l'Accueil et leur ligne dans le menu : terminal, sauvegarde des configurations, réception syslog, vérification de site web, appareils Bluetooth et serveur SFTP. Les fichiers techniques, eux, s'ouvrent depuis l'explorateur.
 
@@ -299,6 +309,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - Espace utilisé et libre de chaque stockage (interne, carte SD, clé USB)
 - Catégories avec compteurs : **Images, Vidéos, Audio, Documents, Archives, APK, Applications, Téléchargements, Corbeille**
 - Accès rapide aux dossiers courants et à vos favoris, fichiers récents en vignettes
+- **Guide des fonctionnalités et aide de chaque écran** (bouton ?) : chaque fonction expliquée pas à pas, autorisations en direct, dépannage, guide en PDF
 
 ### 📂 Navigation
 - Stockage interne, **carte SD**, **clé USB OTG** et racine du système
@@ -497,7 +508,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.0 : `9ff964989dca286e69da89628e211887071ff5b64f4e04a6df716f8184713dd5`
+- Empreinte SHA-256 de l'APK 2.7.1 : `f701964b0a6db184cb1c990c4e5b3c74cdccd0058e1d76c8ec12cc5f828a1740`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
