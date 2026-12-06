@@ -10,13 +10,25 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.6.0**) · Android 8.0 ou plus récent · 8,8 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.6.1**) · Android 8.0 ou plus récent · 8,8 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.6.0
+## 🆕 Nouveautés de la version 2.6.1
+
+**Cache des applis, plus rapide et plus clair** :
+
+- ⚡ **Nettoyage plus rapide** par les Réglages : l'appli réagit dès que l'écran change au lieu d'attendre, et patiente moins après chaque clic
+- ⏱️ **Durée estimée** avant de lancer (d'après le rythme mesuré sur votre téléphone), puis **temps écoulé et temps restant** pendant le nettoyage
+- 🎯 Choix rapide **« Plus de 50 Mo seulement »** : l'essentiel de la place tient souvent dans une dizaine d'applis, inutile de passer des minutes sur les petites
+- 🔒 **Accès bloqué par Android ?** Pour une appli installée hors Play Store, Android grise l'interrupteur de l'accès aux données d'utilisation (« Contrôlé par les paramètres restreints »). L'écran donne maintenant la marche à suivre et ouvre directement la fiche de l'appli : ⋮ → *Autoriser les paramètres restreints*
+- 🛠️ **Correction** : quand les Réglages tardaient à afficher la fiche suivante, l'appli précédente pouvait être vidée une seconde fois et comptée à la place de la suivante
+
+> **Pour aller encore plus vite** : avec Shizuku démarré, le nettoyage se fait directement, en quelques secondes pour toutes les applis. Par les Réglages, réduire les trois *Échelle d'animation* à 0,5x (Options pour les développeurs) raccourcit chaque étape.
+
+### Version 2.6.0
 
 **Nouveau nom : Fichiers-toolbox-6b.** L'appli fait désormais bien plus qu'explorer des fichiers, son nom le dit. La mise à jour s'installe par-dessus l'ancienne version : réglages, connexions, coffre-fort et sauvegardes sont conservés, et les dossiers gardent leur nom (*Documents/Fichiers 6b*, *Téléchargements/Fichiers 6b reçus*).
 
@@ -308,7 +320,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **Libérer de l'espace** (option désactivée par défaut, confirmation demandée) : retire du téléphone les fichiers sauvegardés depuis plus de 30, 90, 180 ou 365 jours, seulement s'ils sont inchangés depuis l'envoi et présents sur le serveur avec la même taille (vérifié juste avant ; au moindre doute, le fichier est gardé)
 
 ### 🧹 Nettoyeur
-- **Cache des applis** : taille du cache de chaque application et nettoyage des applis cochées en une fois (service d'accessibilité ou Shizuku), sans toucher à leurs données
+- **Cache des applis** : taille du cache de chaque application et nettoyage des applis cochées en une fois (service d'accessibilité ou Shizuku), sans toucher à leurs données ; durée estimée, temps restant, choix rapide des plus gros caches
 - Dossiers vides, caches de miniatures (`.thumbnails`), fichiers temporaires et téléchargements interrompus, verrous Office, `Thumbs.db`
 - APK dont l'application est déjà installée, anciens gros téléchargements (à vérifier, non cochés par défaut)
 - Aperçu détaillé avant de nettoyer ; APK et téléchargements passent par la corbeille
@@ -412,6 +424,10 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 **Pourquoi le nettoyage du cache demande un service d'accessibilité ?** Android ne permet à aucune appli de vider le cache d'une autre. Le service fait à votre place ce que vous feriez à la main : ouvrir la fiche de chaque appli dans les Réglages et toucher *Vider le cache*. Avec Shizuku démarré, il n'est pas nécessaire. Pour l'activer sur Android 13 et plus, autorisez d'abord les *Paramètres restreints* dans la fiche de l'appli (⋮).
 
+**L'accès aux données d'utilisation est grisé (« Contrôlé par les paramètres restreints ») ?** Android le bloque pour toute appli installée hors Play Store. Essayez une fois de l'activer (Android refuse), puis ouvrez la fiche de l'appli (Paramètres → Applications → Fichiers-toolbox-6b), touchez ⋮ en haut à droite → *Autoriser les paramètres restreints*, et recommencez. Ce déblocage vaut aussi pour le service d'accessibilité.
+
+**Le nettoyage du cache est long ?** Par les Réglages, l'appli ouvre la fiche de chaque appli : comptez 1 à 3 secondes par appli. Démarrez Shizuku pour un nettoyage direct en quelques secondes, ou cochez *Plus de 50 Mo seulement* : la plupart de la place est libérée sans traiter les petites applis.
+
 **L'audit de sécurité est-il risqué pour mes appareils ?** Non : il ne fait que des lectures (bannières, négociations de protocole, accès invité ou anonyme, communautés SNMP par défaut) et n'essaie aucun mot de passe. N'auditez qu'un réseau qui vous appartient ou pour lequel vous avez une autorisation.
 
 **Pourquoi l'appli demande l'accès à l'appareil photo ?** Uniquement pour scanner le QR code d'un envoi entre téléphones, au moment où vous appuyez sur « Scanner ». Le scanner est intégré (ZXing) : il fonctionne hors ligne et n'utilise pas les services Google.
@@ -420,7 +436,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.6.0 : `9ec9edc8596084a3b2239881c4d8b10cf08d951a8da1c68d4a27628ca631b172`
+- Empreinte SHA-256 de l'APK 2.6.1 : `c3dd6d57bf358d1b01da965d654d24ade240a346ba10896ba039bfff4bbf053a`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
