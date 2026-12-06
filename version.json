@@ -1,8 +1,8 @@
 {
-  "version": "2.5.0",
+  "version": "2.6.0",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/9774d45e0c21d3ddf5685e0ffc5afe3df1a0d0cc/Fichiers6b.apk",
-  "size": 9157483,
-  "sha256": "22f45bb5643b717f4ccbb6ad8aa1234a8b119595d6de2b6e26a14a3327a61d24",
-  "notes": "- Outils réseau : sous-réseaux, lecture de certificats, contrôle de la messagerie d'un domaine, trace de route, lecture SNMP, QR code Wi-Fi.\n- Proxy : la connexion du téléphone pour un PC relié en USB ou point d'accès (SOCKS5 et HTTP), démarrage automatique, tuile des Réglages rapides.\n- Commandes SSH rapides sur vos serveurs SFTP, avec favoris.\n- Surveillance de serveurs : notification si un service tombe ou si un certificat arrive à échéance.\n- Dossier d'audit en PDF, et export des réglages étendu à ces nouveaux outils."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/02c334f4966ef5ead215a513a66b24160b3984b3/Fichiers6b.apk",
+  "size": 9175755,
+  "sha256": "9ec9edc8596084a3b2239881c4d8b10cf08d951a8da1c68d4a27628ca631b172",
+  "notes": "- Nouveau nom : Fichiers 6b devient Fichiers-toolbox-6b. Réglages, dossiers et connexions sont conservés.\n- Cache des applis : la place prise par le cache de chaque application, et son nettoyage en une fois (service d'accessibilité ou Shizuku).\n- Analyse Wi-Fi : les réseaux qu'Android donne à 0 dBm ne sont plus présentés comme « excellents » ni tout proches ; un réseau masqué est rattaché au boîtier qui l'émet.\n- Analyse Wi-Fi : bouton Actualiser, dans la limite d'Android de 4 balayages par 2 minutes."
 }
