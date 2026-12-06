@@ -1,8 +1,8 @@
 {
-  "version": "2.7.1",
+  "version": "2.7.2",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/b01c3abb5c32fe9b20a80fa42cf55d9e3338a938/Fichiers6b.apk",
-  "size": 10154357,
-  "sha256": "f701964b0a6db184cb1c990c4e5b3c74cdccd0058e1d76c8ec12cc5f828a1740",
-  "notes": "- Nouveau : Guide des fonctionnalités (menu ou Accueil > Guide) : 58 fonctions expliquées pas à pas, avec recherche, filtre Nouveautés et bouton pour ouvrir l'outil.\n- Nouveau : bouton ? dans chaque outil : sa fiche, les autorisations nécessaires avec leur état en direct, et ses problèmes fréquents.\n- Nouveau : rubrique Dépannage (14 problèmes fréquents et leur solution), guide complet en PDF, partage d'une fiche.\n- Correction : la comparaison de deux fichiers d'un serveur ou du coffre pouvait rester bloquée.\n- À propos : composants libres et autorisation Position mis à jour."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/86320875972bac1c71c8336c0ada6d8146f67710/Fichiers6b.apk",
+  "size": 10187121,
+  "sha256": "af0fec1e69782f3b27a15aa46715fed223195b6a40e1b1e37e42b3f629cd818c",
+  "notes": "- Doublons entièrement revus : fichiers et dossiers en double, comparaison rapide, place récupérable, copie gardée au meilleur emplacement (DCIM avant Download ou WhatsApp), suppression groupée vers la corbeille.\n- Recherche des doublons sur la carte SD ou dans un dossier précis (⋮ > Chercher les doublons ici)."
 }
