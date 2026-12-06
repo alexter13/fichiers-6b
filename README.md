@@ -10,13 +10,55 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.6.1**) · Android 8.0 ou plus récent · 8,8 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.0**) · Android 8.0 ou plus récent · 9,6 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.6.1
+## 🆕 Nouveautés de la version 2.7.0
+
+**La boîte à outils réseau s'agrandit.** Six nouveaux outils ont chacun leur carte sur l'Accueil et leur ligne dans le menu : terminal, sauvegarde des configurations, réception syslog, vérification de site web, appareils Bluetooth et serveur SFTP. Les fichiers techniques, eux, s'ouvrent depuis l'explorateur.
+
+**🖥️ Terminal** :
+
+- 🔌 **SSH, Telnet et console série par câble USB** : le câble console d'un commutateur ou d'un pare-feu se branche sur le téléphone, sans pilote ni root (adaptateurs CDC-ACM, FTDI, Silicon Labs CP210x, WCH CH340/CH341, Prolific PL2303 ; de 9 600 à 115 200 bauds)
+- 🗂️ **Plusieurs sessions en onglets**, qui restent ouvertes quand vous changez d'écran ; barre de touches (Échap, Tab, Ctrl+C, flèches, menu Ctrl), taille du texte réglable, émulation VT100 / xterm en couleurs
+- 📋 Session **copiée, partagée ou enregistrée** dans *Documents/Fichiers 6b/Terminal* ; vos équipements enregistrés et vos serveurs SFTP s'ouvrent en un geste
+
+**💾 Sauvegarde des configurations** :
+
+- 📥 La configuration des **commutateurs, routeurs et pare-feu** est lue en SSH, sans rien modifier : **HPE Comware / H3C, Cisco IOS / IOS-XE** (mot de passe *enable* compris), **HPE Aruba CX, ProCurve / Aruba OS-Switch, FortiGate, MikroTik RouterOS, pfSense / OPNsense**, Linux ou toute autre commande
+- 🗓️ **Sauvegarde quotidienne** : une version n'est enregistrée que si la configuration a changé (dates et compteurs ignorés) et une notification vous prévient d'un changement ou d'un échec ; 100 versions gardées par équipement dans *Documents/Fichiers 6b/Configurations*
+- 🔍 **Comparaison de deux versions** : lignes ajoutées et retirées en couleur, différences seules ou texte complet, à partager. La même comparaison sert pour **deux fichiers texte quelconques** (sélectionnez-en deux → *Comparer les deux fichiers*)
+
+**🩺 Surveillance de serveurs enrichie** :
+
+- 🌐 **Pages web** (code de réponse, mot attendu dans la page, certificat interne accepté si vous le choisissez), **noms DNS** (résolveur du téléphone ou serveur au choix, adresse attendue) et **valeurs SNMP** comparées à un seuil, avec des modèles prêts à l'emploi : interface active, onduleur sur secteur, batterie d'onduleur, charge et disque d'un serveur Linux
+- 📈 **Disponibilité sur 24 heures et sur 7 jours**, temps de réponse moyen et courbe de chaque contrôle
+- 📱 **Widget d'écran d'accueil « Surveillance »** : l'état de tous les contrôles d'un coup d'œil, et un bouton *Vérifier*
+
+**📜 Réception syslog** : le téléphone reçoit les journaux des équipements du réseau (UDP, port 5514 par défaut), les classe par gravité, les filtre et les enregistre dans *Documents/Fichiers 6b/Syslog*. Il comprend les formats RFC 3164 et RFC 5424, Comware, Cisco, MikroTik et FortiGate, et donne les commandes à copier pour régler Comware, Cisco, Aruba, FortiGate, MikroTik, pfSense / OPNsense et Linux (rsyslog).
+
+**🔎 Vérification de site web** : passage en HTTPS et redirections, en-têtes de sécurité (HSTS, CSP, X-Frame-Options…), cookies, versions de TLS acceptées, certificat, fichier *security.txt*, échéance, verrouillage et DNSSEC du nom de domaine (RDAP). Les constats sont classés par gravité ; ajoutez-les au **dossier d'audit PDF** (nouveau chapitre *Sites web*) ou surveillez la page en un geste.
+
+**📶 Appareils Bluetooth** : écoute passive des appareils Bluetooth à basse consommation (montres, écouteurs, capteurs, balises) avec fabricant et distance estimée. Les **localisateurs** (AirTag et réseau Localiser d'Apple, SmartTag Samsung, Tile, réseau Localiser de Google) sont repérés, et un localisateur **éloigné de son propriétaire** est signalé en tête. Nouveau chapitre *Bluetooth* du dossier d'audit.
+
+**🧬 Fichiers techniques** :
+
+- 🔢 **Vue hexadécimale** de n'importe quel fichier, avec recherche de texte ou d'octets (`4F 4B`), et **type réel** reconnu au contenu : un « .pdf » qui est en fait un programme est signalé (sélection → *Inspecter*, et dans *Propriétés*)
+- 📊 Un appui suffit pour ouvrir un **CSV / TSV en tableau** (séparateur et encodage détectés, tri par colonne, filtre), un **JSON en arborescence** (json, geojson, har) ou une **base SQLite** (tables, structure, requêtes en lecture seule, sur une copie : le fichier d'origine n'est jamais modifié)
+
+**📡 Serveur SFTP** : le téléphone partage le dossier de votre choix (Documents, Photos, Téléchargements ou tout le stockage) avec WinSCP, FileZilla ou la commande `sftp` d'un ordinateur du même réseau. Un seul compte protégé par mot de passe, **lecture seule** en option, empreinte de la clé du serveur affichée, arrêt automatique après 15 minutes sans activité.
+
+**🧽 Cache des applis** :
+
+- ⏰ **Nettoyage automatique** chaque jour, chaque semaine ou chaque mois, par Shizuku (sans prendre la main sur l'écran) ; les applis décochées sont laissées de côté et une notification donne la place libérée
+- 📱 Libellés des Réglages de **Samsung (One UI), Huawei (EMUI), Oppo, OnePlus et Realme (ColorOS)** ajoutés à ceux d'Android d'origine et de Xiaomi
+
+> **À savoir.** Android interdit aux applis les ports inférieurs à 1024 : la réception syslog écoute donc sur le port 5514 et le serveur SFTP sur le 2222 (les commandes proposées pour les équipements en tiennent compte). Au branchement d'un câble console, Android demande votre accord pour l'adaptateur USB. Sur les marques dont les écrans des Réglages ne sont pas reconnus, une appli est comptée en échec, sans rien toucher.
+
+### Version 2.6.1
 
 **Cache des applis, plus rapide et plus clair** :
 
@@ -233,7 +275,7 @@ La plupart des explorateurs de fichiers gratuits du Play Store se financent par 
 - ❌ **Aucun traqueur ni statistique** : aucune bibliothèque d'analyse (Google Analytics, Firebase, Facebook SDK…) n'est intégrée
 - ❌ **Aucun compte** à créer, aucune inscription, aucun e-mail demandé
 - ❌ **Aucun abonnement**, aucun achat intégré, aucune fonction bloquée
-- ✅ **Vos fichiers restent sur votre téléphone** : l'application ne communique qu'avec les serveurs que **vous** configurez (Google Drive, NAS, serveur SFTP…), avec GitHub pour ses mises à jour, et avec les services que vous lancez vous-même (test de débit, latence en continu, vérification VirusTotal)
+- ✅ **Vos fichiers restent sur votre téléphone** : l'application ne communique qu'avec les serveurs que **vous** configurez (Google Drive, NAS, serveur SFTP…), avec GitHub pour ses mises à jour, et avec les services que vous lancez vous-même (test de débit, latence en continu, vérification VirusTotal, annuaire RDAP des noms de domaine)
 
 ---
 
@@ -283,6 +325,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **Gros fichiers** : les 200 fichiers qui prennent le plus de place
 - **Doublons** : détection des fichiers identiques pour libérer de l'espace
 - **Applications installées** : sauvegarder l'APK, partager, désinstaller
+- **Fichiers techniques** : vue hexadécimale avec recherche, type réel reconnu au contenu (extension trompeuse signalée), tableaux CSV / TSV, arborescence JSON, bases SQLite en lecture seule, comparaison de deux fichiers texte
 
 ### 🗜️ Archives
 - **ZIP, 7z, RAR (de RAR 1.5 à RAR 7, RAR 5 compris), TAR, TAR.GZ / TGZ, TAR.BZ2, TAR.XZ, GZ, BZ2, XZ** : extraction ici ou dans un sous-dossier
@@ -305,11 +348,17 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **Analyse Wi-Fi** : réseaux à portée (2,4 / 5 / 6 GHz) avec fabricant et distance théorique, occupation et note des canaux, canal conseillé, cadran et suivi du signal, relevé et carte de couverture, évolution de toutes les bornes, constats de sécurité et bornes suspectes, diagnostic de la connexion, test de débit, débit interne, historique des débits, latence en continu, recherche de borne, journal de surveillance, compte rendu PDF et relevé CSV, widget d'écran d'accueil, actualisation à la demande ; les réseaux dont Android ne donne pas le signal sont signalés comme tels
 - **Outils réseau** : ping, ports, DNS, connexion Wi-Fi et QR code Wi-Fi, réveil à distance, calcul de sous-réseaux, lecture de certificats, contrôle de la messagerie d'un domaine (SPF, DKIM, DMARC), trace de route, lecture SNMP
 - **Proxy SOCKS5 et HTTP** : la connexion du téléphone pour un PC relié en USB, point d'accès ou Bluetooth ; démarrage automatique avec le partage de connexion, tuile des Réglages rapides
+- **Terminal** SSH, Telnet et **console série par câble USB** (CDC-ACM, FTDI, CP210x, CH340/CH341, PL2303), sessions en onglets
 - **Commandes SSH** sur les serveurs enregistrés en SFTP, avec favoris
-- **Surveillance de serveurs** : ping, port et échéance de certificat, avec notifications
-- **Dossier d'audit en PDF** : page de garde, synthèse des constats et tous les relevés réunis
+- **Sauvegarde des configurations** des commutateurs, routeurs et pare-feu (Comware, Cisco, Aruba, FortiGate, MikroTik, pfSense / OPNsense...) : quotidienne, une version à chaque changement, comparaison des versions
+- **Réception syslog** des équipements du réseau : classement par gravité, filtre, enregistrement
+- **Surveillance de serveurs** : ping, port, échéance de certificat, page web, nom DNS et valeur SNMP, avec notifications, disponibilité sur 24 h et 7 jours et widget d'écran d'accueil
+- **Vérification de site web** : HTTPS, en-têtes de sécurité, cookies, versions de TLS, certificat, security.txt, échéance du nom de domaine
+- **Appareils Bluetooth** à proximité, avec repérage des localisateurs (AirTag, SmartTag, Tile...)
+- **Dossier d'audit en PDF** : page de garde, synthèse des constats et tous les relevés réunis (réseau, Wi-Fi, sites web, Bluetooth...)
 - **Envoi vers un téléphone par QR code** : le destinataire scanne et reçoit les fichiers par le Wi-Fi (avec Fichiers-toolbox-6b : dossier « Téléchargements/Fichiers 6b reçus » ; sans l'appli ou sur iPhone : page de téléchargement). Adresse secrète à usage unique (jeton 128 bits), seuls les fichiers choisis sont visibles, arrêt automatique après 15 min d'inactivité
 - **Partage Wi-Fi vers PC** : récupérez (et déposez) des fichiers du téléphone depuis le navigateur d'un ordinateur, sans câble ni logiciel
+- **Serveur SFTP** : le téléphone partage un dossier avec WinSCP, FileZilla ou un script, sur le réseau local
 - Copier et déplacer **entre tous les emplacements** : téléphone ↔ Drive ↔ Nextcloud ↔ NAS ↔ serveur
 
 ### 💾 Sauvegarde automatique
@@ -320,7 +369,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **Libérer de l'espace** (option désactivée par défaut, confirmation demandée) : retire du téléphone les fichiers sauvegardés depuis plus de 30, 90, 180 ou 365 jours, seulement s'ils sont inchangés depuis l'envoi et présents sur le serveur avec la même taille (vérifié juste avant ; au moindre doute, le fichier est gardé)
 
 ### 🧹 Nettoyeur
-- **Cache des applis** : taille du cache de chaque application et nettoyage des applis cochées en une fois (service d'accessibilité ou Shizuku), sans toucher à leurs données ; durée estimée, temps restant, choix rapide des plus gros caches
+- **Cache des applis** : taille du cache de chaque application et nettoyage des applis cochées en une fois (service d'accessibilité ou Shizuku), sans toucher à leurs données ; durée estimée, temps restant, choix rapide des plus gros caches, nettoyage automatique avec Shizuku
 - Dossiers vides, caches de miniatures (`.thumbnails`), fichiers temporaires et téléchargements interrompus, verrous Office, `Thumbs.db`
 - APK dont l'application est déjà installée, anciens gros téléchargements (à vérifier, non cochés par défaut)
 - Aperçu détaillé avant de nettoyer ; APK et téléchargements passent par la corbeille
@@ -377,6 +426,10 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 - 🩺 **Surveillance de serveurs, commandes SSH, lecture SNMP, certificats, messagerie** : l'appli ne contacte que les adresses que vous indiquez (et le serveur DNS choisi pour le contrôle de messagerie). La communauté SNMP n'est pas enregistrée ; les commandes SSH emploient les identifiants de la connexion SFTP, chiffrés comme les autres
 - 🔀 **Proxy** : le trafic du PC relié traverse le téléphone sans être lu ni enregistré ; par défaut le proxy n'écoute que sur le lien vers le PC, et un identifiant peut être exigé
 - 🧽 **Cache des applis** : l'*accès aux données d'utilisation* ne sert qu'à lire la taille du cache de chaque appli. Le service d'accessibilité ne regarde que les écrans des Réglages, et seulement pendant un nettoyage que vous lancez ; il ne lit rien d'autre, ne saisit rien et n'envoie rien
+- 🖥️ **Terminal et sauvegarde des configurations** : les identifiants des équipements sont chiffrés comme ceux des connexions ; la lecture d'une configuration ne modifie rien et les versions restent sur le téléphone. Telnet, non chiffré, est signalé comme tel
+- 🔎 **Vérification de site web** : l'appli ne contacte que le site indiqué et, pour l'échéance du nom de domaine, l'annuaire RDAP de son registre (trouvé dans la liste publique de l'IANA, `data.iana.org`, à défaut `rdap.org`)
+- 📶 **Appareils Bluetooth** : écoute passive, aucune connexion à un appareil, rien n'est envoyé ; la position du téléphone n'est jamais lue
+- 📡 **Serveur SFTP et réception syslog** : joignables seulement depuis le réseau local et seulement quand vous les démarrez ; le serveur SFTP n'ouvre que le dossier choisi, sans terminal ni commandes
 - 📦 **Mises à jour vérifiées** : empreinte SHA-256 et certificat de signature contrôlés avant chaque installation
 - Google Drive : connexion officielle via les services Google ; aucun mot de passe ne transite par l'application
 
@@ -416,7 +469,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 **Mes RAR ne s'ouvrent pas ?** Depuis la 1.7, tous les formats RAR sont lus (RAR 1.5 à RAR 7). Seule exception : les archives créées avec un dictionnaire géant (option WinRAR 7 de plus d'1 Go) dépassent la mémoire d'un téléphone ; un message l'indique clairement.
 
-**Pourquoi l'appli peut demander la « Position » ?** Uniquement sur l'écran *Analyse Wi-Fi* : Android ne donne la liste des réseaux Wi-Fi voisins, et le nom du réseau connecté, qu'aux applis autorisées à connaître la position exacte, localisation activée. L'appli ne lit jamais votre position, et cette liste ne quitte le téléphone que si vous partagez vous-même le compte rendu. L'onglet « Signal » fonctionne sans cette autorisation.
+**Pourquoi l'appli peut demander la « Position » ?** Uniquement sur les écrans *Analyse Wi-Fi* et *Appareils Bluetooth* : Android ne donne la liste des réseaux Wi-Fi voisins (et le nom du réseau connecté), ni les annonces Bluetooth, qu'aux applis autorisées à connaître la position exacte, localisation activée. Pour le Bluetooth, Android 12 et plus demande aussi l'autorisation « Appareils à proximité ». L'appli ne lit jamais votre position, et ces listes ne quittent le téléphone que si vous les partagez vous-même. L'onglet « Signal » de l'analyse Wi-Fi fonctionne sans cette autorisation.
 
 **La liste des réseaux Wi-Fi ne se met à jour que toutes les 30 secondes ?** C'est une limite d'Android : 4 balayages par période de 2 minutes. Le bouton *Actualiser* en lance un à la demande, dans cette limite. Elle se lève dans *Options pour les développeurs → Limitation de la recherche Wi-Fi*. Les appareils connectés aux bornes ne sont pas visibles : il faudrait une carte Wi-Fi en mode moniteur, ce qu'un téléphone ne permet pas.
 
@@ -430,13 +483,21 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 **L'audit de sécurité est-il risqué pour mes appareils ?** Non : il ne fait que des lectures (bannières, négociations de protocole, accès invité ou anonyme, communautés SNMP par défaut) et n'essaie aucun mot de passe. N'auditez qu'un réseau qui vous appartient ou pour lequel vous avez une autorisation.
 
+**Quel câble pour la console série ?** Un câble console USB (USB vers RJ45 ou vers DB9, puce FTDI, Silicon Labs CP210x, WCH CH340/CH341 ou Prolific PL2303), ou le port console USB de l'équipement (Cisco, HPE et Aruba récents), relié au téléphone par un adaptateur USB-C (OTG). Au branchement, Android demande votre accord pour l'adaptateur. Cisco, HPE Comware, ProCurve et FortiGate parlent à 9 600 bauds ; Aruba CX, MikroTik et la plupart des serveurs à 115 200.
+
+**Pourquoi la réception syslog écoute sur le port 5514 et pas 514 ?** Android interdit aux applis les ports inférieurs à 1024. Réglez l'équipement pour qu'il envoie ses journaux au port 5514 du téléphone : l'écran donne la commande pour chaque marque. Un équipement qui ne sait envoyer que vers le port 514 ne peut pas joindre le téléphone directement.
+
+**Le serveur SFTP est-il sûr ?** Le trafic est chiffré (SSH) et le serveur n'accepte qu'un compte, protégé par un mot de passe tiré au hasard ; il n'ouvre que le dossier choisi, sans terminal ni commandes, et s'arrête seul après 15 minutes sans activité. Vérifiez à la première connexion que l'empreinte annoncée par WinSCP ou FileZilla est celle affichée par l'appli. Il reste joignable par tout appareil du même réseau : évitez de le démarrer sur un Wi-Fi public, ou choisissez *Lecture seule*.
+
+**Le nettoyage automatique du cache ne se fait pas ?** Il passe uniquement par Shizuku, qui doit être démarré (à refaire après chaque redémarrage du téléphone). Sinon, le passage est sauté et une notification l'indique ; *Cache des applis* affiche le compte rendu du dernier passage.
+
 **Pourquoi l'appli demande l'accès à l'appareil photo ?** Uniquement pour scanner le QR code d'un envoi entre téléphones, au moment où vous appuyez sur « Scanner ». Le scanner est intégré (ZXing) : il fonctionne hors ligne et n'utilise pas les services Google.
 
 ---
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.6.1 : `c3dd6d57bf358d1b01da965d654d24ade240a346ba10896ba039bfff4bbf053a`
+- Empreinte SHA-256 de l'APK 2.7.0 : `9ff964989dca286e69da89628e211887071ff5b64f4e04a6df716f8184713dd5`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
