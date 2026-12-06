@@ -1,8 +1,8 @@
 {
-  "version": "2.6.0",
+  "version": "2.6.1",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/02c334f4966ef5ead215a513a66b24160b3984b3/Fichiers6b.apk",
-  "size": 9175755,
-  "sha256": "9ec9edc8596084a3b2239881c4d8b10cf08d951a8da1c68d4a27628ca631b172",
-  "notes": "- Nouveau nom : Fichiers 6b devient Fichiers-toolbox-6b. Réglages, dossiers et connexions sont conservés.\n- Cache des applis : la place prise par le cache de chaque application, et son nettoyage en une fois (service d'accessibilité ou Shizuku).\n- Analyse Wi-Fi : les réseaux qu'Android donne à 0 dBm ne sont plus présentés comme « excellents » ni tout proches ; un réseau masqué est rattaché au boîtier qui l'émet.\n- Analyse Wi-Fi : bouton Actualiser, dans la limite d'Android de 4 balayages par 2 minutes."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/5cd11f2f33783d061cfd7f962ada1343ff0420a9/Fichiers6b.apk",
+  "size": 9175751,
+  "sha256": "c3dd6d57bf358d1b01da965d654d24ade240a346ba10896ba039bfff4bbf053a",
+  "notes": "- Cache des applis : nettoyage plus rapide par les Réglages, durée estimée et temps restant affichés, choix rapide des applis de plus de 50 Mo.\n- Cache des applis : correction d'un risque de vider deux fois l'appli précédente quand les Réglages tardent à changer de page.\n- Cache des applis : marche à suivre affichée quand Android bloque l'accès aux données d'utilisation (« paramètres restreints »)."
 }
