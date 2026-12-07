@@ -1,8 +1,8 @@
 {
-  "version": "2.7.2",
+  "version": "2.7.3",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/86320875972bac1c71c8336c0ada6d8146f67710/Fichiers6b.apk",
-  "size": 10187121,
-  "sha256": "af0fec1e69782f3b27a15aa46715fed223195b6a40e1b1e37e42b3f629cd818c",
-  "notes": "- Doublons entièrement revus : fichiers et dossiers en double, comparaison rapide, place récupérable, copie gardée au meilleur emplacement (DCIM avant Download ou WhatsApp), suppression groupée vers la corbeille.\n- Recherche des doublons sur la carte SD ou dans un dossier précis (⋮ > Chercher les doublons ici)."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/8dd6b64f3dafa758e2e44116fc6199ec68a329a2/Fichiers6b.apk",
+  "size": 10187125,
+  "sha256": "ae78cffa3a91edfc4502fa3780d4a76b2ce546874ba4c6a418ac5168efec7123",
+  "notes": "- Doublons : la règle du choix de la copie gardée est expliquée à l'écran.\n- Doublons : le dernier exemplaire d'un groupe peut aussi être supprimé, après confirmation.\n- Barre de défilement à droite dans les doublons et le guide."
 }
