@@ -10,13 +10,19 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.2**) · Android 8.0 ou plus récent · 9,7 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.3**) · Android 8.0 ou plus récent · 9,7 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.2
+## 🆕 Nouveautés de la version 2.7.3
+
+- 🗂️ **Doublons** : la règle du choix de la copie gardée est expliquée sous ses boutons (meilleur emplacement : DCIM, Pictures, Documents, Music, Movies avant les autres dossiers, eux-mêmes avant Download, WhatsApp, Telegram, Bluetooth ou un cache ; à égalité, la plus ancienne)
+- 🗑️ **Dernier exemplaire** : cocher la dernière copie gardée d'un groupe demande confirmation, puis tout le groupe peut partir ; le bas de l'écran signale les groupes supprimés en entier
+- ↕️ **Barre de défilement** à droite dans les doublons et le guide : on la fait glisser, ou on la touche, pour aller directement à un endroit de la liste
+
+### Version 2.7.2
 
 **🗂️ Doublons entièrement revus** (Accueil → *Doublons*) : un nouvel écran qui trouve les **fichiers** identiques, même sous un autre nom, et les **dossiers** copiés en double (« Photos 2023 » et sa copie de sauvegarde, par exemple ; seul le dossier le plus haut est signalé, pas chacun de ses sous-dossiers).
 
@@ -518,7 +524,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.2 : `af0fec1e69782f3b27a15aa46715fed223195b6a40e1b1e37e42b3f629cd818c`
+- Empreinte SHA-256 de l'APK 2.7.3 : `ae78cffa3a91edfc4502fa3780d4a76b2ce546874ba4c6a418ac5168efec7123`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
