@@ -1,8 +1,8 @@
 {
-  "version": "2.7.3",
+  "version": "2.7.4",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/8dd6b64f3dafa758e2e44116fc6199ec68a329a2/Fichiers6b.apk",
-  "size": 10187125,
-  "sha256": "ae78cffa3a91edfc4502fa3780d4a76b2ce546874ba4c6a418ac5168efec7123",
-  "notes": "- Doublons : la règle du choix de la copie gardée est expliquée à l'écran.\n- Doublons : le dernier exemplaire d'un groupe peut aussi être supprimé, après confirmation.\n- Barre de défilement à droite dans les doublons et le guide."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/300cf0e97cbe0a1acbca2b3b8aa300e6d61aef29/Fichiers6b.apk",
+  "size": 10203509,
+  "sha256": "8f90b9d94bc8457063772218d0066d22b37a2bbac3c43c8cafd5dd6d9d7a42a8",
+  "notes": "- Analyse Wi-Fi : mode « En déplacement » pour suivre le signal en marchant (balayage toutes les 3 secondes si la limite d'Android est levée, sinon les 4 balayages permis sont gardés pour le bouton).\n- Analyse Wi-Fi : filtre par réseau, avec le meilleur signal par bande, et signal en direct de la borne connectée.\n- Flèche à côté de chaque signal : ce qu'il a gagné ou perdu depuis la mesure précédente."
 }
