@@ -10,13 +10,23 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.3**) · Android 8.0 ou plus récent · 9,7 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.4**) · Android 8.0 ou plus récent · 9,7 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.3
+## 🆕 Nouveautés de la version 2.7.4
+
+**Analyse Wi-Fi : chercher le meilleur signal en se déplaçant** (Accueil → *Analyse Wi-Fi*, onglet *Réseaux*) :
+
+- 🚶 **Mode « En déplacement »** : si la *Limitation de la recherche Wi-Fi* d'Android est levée, la liste se met à jour **toutes les 3 secondes** (contre 10 auparavant). Tant qu'elle est active (4 balayages par période de 2 minutes), plus aucun balayage automatique ne les consomme : ils sont **gardés pour le bouton « Actualiser ici »**, avec le nombre restant et l'attente affichés. La carte *Actualisation* explique comment lever la limite et ouvre directement les options pour les développeurs (ou *À propos du téléphone* s'il faut d'abord les afficher). Le mode est mémorisé
+- 🎯 **Filtre par réseau** : puce *Réseau* (ou *Ne montrer que ce réseau* dans la fiche d'une borne) pour ne garder qu'un nom de réseau, sur toutes ses bornes et toutes les bandes ; un encadré donne le **meilleur signal reçu ici, par bande**, et chaque borne affiche son adresse pour distinguer box, répéteurs et mesh. L'onglet *Évolution* suit le même filtre
+- 📶 **Signal en direct** de la borne à laquelle le téléphone est connecté, sans attendre les balayages
+- ▲▼ **Gain ou perte** de chaque borne depuis la mesure précédente (à partir de 3 dB), pour savoir tout de suite si l'on s'approche ou s'éloigne
+- 🛠️ Guide : nouvelle fiche de dépannage « La liste Wi-Fi ne suit pas quand je me déplace »
+
+### Version 2.7.3
 
 - 🗂️ **Doublons** : la règle du choix de la copie gardée est expliquée sous ses boutons (meilleur emplacement : DCIM, Pictures, Documents, Music, Movies avant les autres dossiers, eux-mêmes avant Download, WhatsApp, Telegram, Bluetooth ou un cache ; à égalité, la plus ancienne)
 - 🗑️ **Dernier exemplaire** : cocher la dernière copie gardée d'un groupe demande confirmation, puis tout le groupe peut partir ; le bas de l'écran signale les groupes supprimés en entier
@@ -524,7 +534,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.3 : `ae78cffa3a91edfc4502fa3780d4a76b2ce546874ba4c6a418ac5168efec7123`
+- Empreinte SHA-256 de l'APK 2.7.4 : `8f90b9d94bc8457063772218d0066d22b37a2bbac3c43c8cafd5dd6d9d7a42a8`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
