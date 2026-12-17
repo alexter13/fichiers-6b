@@ -10,13 +10,25 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.4**) · Android 8.0 ou plus récent · 9,7 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.5**) · Android 8.0 ou plus récent · 9,8 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.4
+## 🆕 Nouveautés de la version 2.7.5
+
+**Analyse Wi-Fi : placer un répéteur, vérifier l'itinérance, prouver une amélioration** (Accueil → *Analyse Wi-Fi*) :
+
+- 📍 **Relevé de placement** : à chaque endroit, *Noter ici* (onglet *Réseaux*, réseau filtré) ou *Mesurer ici* (onglet *Signal*) garde **toutes les bornes du réseau** : box, répéteurs, satellites de maillage. Un tableau donne chaque borne à chaque endroit, et l'appli conseille **où poser un répéteur** : là où la box arrive entre -60 et -67 dBm (assez fort pour bien la relayer, assez loin pour étendre la couverture). Avec plusieurs boîtiers, on choisit la box de référence. Le relevé survit à un arrêt de l'appli et s'exporte en CSV
+- ⚡ **Débit réel au point** (au choix) : quelques secondes vers un de vos serveurs (NAS, SFTP, SMB, WebDAV) ou vers Internet, notées à côté des dBm, car un bon signal ne garantit pas un bon débit
+- 🔔 **Bip et vibration** sur le réseau suivi : le bip accélère quand le signal monte, et le téléphone vibre quand il atteint le seuil choisi (-70, -65 ou -60 dBm) : on cherche l'emplacement sans regarder l'écran
+- 🔀 **Itinérance** (maillage, répéteurs) : alerte quand le téléphone reste accroché à une borne faible alors qu'une autre du même réseau arrive 10 dB plus fort ; normes **802.11k, v et r** annoncées par chaque borne (fiche de la borne, encadré du réseau et diagnostic) ; signalement du téléphone resté en 2,4 GHz quand le 5 GHz arrive bien
+- ⚖️ **Avant / après** (onglet *Outils*) : enregistrez l'état du Wi-Fi, changez un réglage (canal, emplacement, répéteur), enregistrez de nouveau : signal, débit négocié, canal, note du canal, voisins, débit mesuré et constats de sécurité, comparés ligne à ligne. La comparaison part dans le **compte rendu PDF**
+- 📈 **Évolution** suivie sur 15 minutes ou **1 heure**, et **export CSV** de tous les balayages (horodatés, une ligne par borne)
+- 📖 Guide : fiches « Placer un répéteur ou un satellite » et « Avant / après Wi-Fi »
+
+### Version 2.7.4
 
 **Analyse Wi-Fi : chercher le meilleur signal en se déplaçant** (Accueil → *Analyse Wi-Fi*, onglet *Réseaux*) :
 
@@ -534,7 +546,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.4 : `8f90b9d94bc8457063772218d0066d22b37a2bbac3c43c8cafd5dd6d9d7a42a8`
+- Empreinte SHA-256 de l'APK 2.7.5 : `7c22e077768e0747327371fde671fefc93b7f376a859f2f65b153a810d8cd9e4`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
