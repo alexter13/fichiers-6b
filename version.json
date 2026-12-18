@@ -1,8 +1,8 @@
 {
-  "version": "2.7.5",
+  "version": "2.7.6",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/61fa76e5c1c3bc119354a59b89ee3b199d819545/Fichiers6b.apk",
-  "size": 10236297,
-  "sha256": "7c22e077768e0747327371fde671fefc93b7f376a859f2f65b153a810d8cd9e4",
-  "notes": "- Analyse Wi-Fi : relevé pièce par pièce de toutes les bornes du réseau, avec l'emplacement conseillé pour un répéteur et, au choix, le débit réel à chaque point.\n- Bip et vibration quand le réseau suivi atteint le signal voulu ; diagnostic d'itinérance (borne collante, 802.11k/v/r).\n- Avant / après : deux états du Wi-Fi comparés, repris dans le compte rendu PDF ; export CSV de l'évolution, suivie jusqu'à 1 heure."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/e785bf6007b447a8293ddc93f8f4120ccdf546b3/Fichiers6b.apk",
+  "size": 10252681,
+  "sha256": "c4a38055f8ecd50b31d35e00bbc1ed30442d0d0d752c112bafc63b3530f88846",
+  "notes": "- Analyse Wi-Fi, onglet Sécurité : détection renforcée des bornes suspectes (point d'accès qui imite un réseau, adresse qui change de nom, nom imité, réseau connu venu d'une borne inconnue, faux hotspot, caméra, coupures répétées).\n- « Localiser cette borne » ouvre la recherche de borne directement sur la borne signalée."
 }
