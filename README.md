@@ -10,13 +10,27 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.5**) · Android 8.0 ou plus récent · 9,8 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.6**) · Android 8.0 ou plus récent · 9,8 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.5
+## 🆕 Nouveautés de la version 2.7.6
+
+**Analyse Wi-Fi : repérer les bornes suspectes** (Accueil → *Analyse Wi-Fi* → onglet *Sécurité*). Analyse passive : l'appli lit seulement ce que les bornes diffusent, rien n'est émis vers elles. Chaque constat dit aussi ce qui peut l'expliquer sans malveillance :
+
+- 🎭 **Adresse qui change de nom** : une même borne qui annonce plusieurs réseaux en quelques minutes, signature des appareils qui se font passer pour les réseaux que cherchent les téléphones (type « Pineapple »)
+- 👯 **Adresse clonée** : une même adresse de borne reçue sur deux canaux d'une même bande
+- 🔤 **Nom imité** : un réseau dont le nom ne diffère du vôtre, ou d'un réseau où le téléphone s'est déjà connecté, que par des caractères qui se ressemblent (O et 0, l et 1, espace en trop, lettre cyrillique, caractère invisible) ; le piège est rendu visible
+- 🏠 **Réseau connu, borne inconnue** : un réseau déjà utilisé (retenu à la connexion : nom, boîtier, protection) diffusé ici par un autre appareil, plus grave s'il est moins protégé. Réseaux d'opérateur (FreeWifi, SFR WiFi FON...) et partage de connexion d'un téléphone écartés
+- ☕ **Faux hotspot** : réseau ouvert au nom de lieu public (gare, hôtel, café...), émis par une adresse aléatoire sans box derrière
+- 📷 **Caméras** : bornes au nom ou au fabricant de caméra ou d'enregistreur, utile dans un logement loué
+- 📶 **Coupures répétées malgré un bon signal** (surveillance du Wi-Fi) : brouillage ou appareil qui force les déconnexions ; la protection des trames de gestion (PMF) est conseillée
+- 📡 **Localiser cette borne** : depuis un constat, la recherche de borne s'ouvre sur elle, avec son adresse quand plusieurs bornes portent le même nom
+- 📖 Guide : fiche « Bornes suspectes »
+
+### Version 2.7.5
 
 **Analyse Wi-Fi : placer un répéteur, vérifier l'itinérance, prouver une amélioration** (Accueil → *Analyse Wi-Fi*) :
 
@@ -546,7 +560,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.5 : `7c22e077768e0747327371fde671fefc93b7f376a859f2f65b153a810d8cd9e4`
+- Empreinte SHA-256 de l'APK 2.7.6 : `c4a38055f8ecd50b31d35e00bbc1ed30442d0d0d752c112bafc63b3530f88846`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
