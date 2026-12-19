@@ -10,13 +10,28 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.7**) · Android 8.0 ou plus récent · 9,8 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.8**) · Android 8.0 ou plus récent · 9,9 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.7
+## 🆕 Nouveautés de la version 2.7.8
+
+**Outils réseau : toute la trousse dans un onglet** (Accueil → *Outils réseau*) :
+
+- 🧰 **Onglet « Tous les outils »** en tête : une grille qui mène à chaque outil ; le bouton Retour d'un outil y ramène. Le Wi-Fi garde son onglet (connexion, analyse, test de débit, QR code)
+- 🔎 **Whois** : bureau d'enregistrement et dates d'un domaine, ou titulaire, plage et contact d'abus d'une adresse IP (registres RDAP : RIPE, ARIN...)
+- 🌍 **IP publique** : adresse vue d'Internet (IPv4 et IPv6), pays, nom inverse et opérateur, interrogés seulement à la demande
+- 📡 **Bonjour** : tous les services annoncés sur le réseau (partages, imprimantes, scanners, Chromecast, AirPlay, Sonos, HomeKit, Home Assistant...)
+- 🔌 **UPnP** : appareils du réseau, et ports que la box a ouverts vers Internet à leur demande, avec constat de sécurité (lecture seule)
+- 🏠 **Accès à la box** : page d'administration, ports qui répondent, où trouver le mot de passe selon le modèle (Livebox, Freebox, Bbox, SFR, FRITZ!Box...) ; constats Telnet et HTTP. Jamais d'essai de mot de passe
+- 🔐 **Mots de passe** : générateur (longueur, caractères, sans O/0 ni l/1, phrase de passe) avec sa robustesse ; rien n'est enregistré
+- 🗺️ **Balayer une plage** : un autre sous-réseau ou une plage à travers un VPN (10.0.20.0/24, 192.168.1.10-50...)
+- 🕒 **Historique des balayages** : chaque balayage daté, appareils apparus et disparus depuis le précédent, export CSV
+- 📖 Guide : fiches « Outils réseau » et « Historique des balayages et autres plages » mises à jour
+
+### Version 2.7.7
 
 **L'appli par défaut d'Android, type par type** :
 
@@ -571,7 +586,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.7 : `238284596d2877b78d0afc174faa8f077754ad7c2a098837b19cb11486546d34`
+- Empreinte SHA-256 de l'APK 2.7.8 : `52bc538ec7c43043478f04dd327b9192580be8c2fb0a82ab7279af5eac44b67b`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
