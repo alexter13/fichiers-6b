@@ -1,8 +1,8 @@
 {
-  "version": "2.7.10",
+  "version": "2.7.11",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/23074a4fb0dd13f5294ad8ce9770a583a7c3cd94/Fichiers6b.apk",
-  "size": 10483025,
-  "sha256": "c49fa16c44ce9a9697f6966656e4f02118043b5097fd22780232ed3216af6011",
-  "notes": "- Effaceur de métadonnées : photos, lots, dossiers, appareil photo, PDF et Office ; ce que contient chaque fichier, puis copie propre ou remplacement ; entrée « Sans métadonnées » dans le menu Partager.\n- Outils réseau : configuration détaillée (téléphone, réseau, Internet), latence multiple en continu, GeoPing depuis le monde entier, débit iPerf3.\n- Réveil à distance avec port et mot de passe SecureOn, Bonjour par appareil, bornes Wi-Fi groupées par boîtier, nom, fabricant ou canal."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/897b2a9925c4f88fdac5408b03d42a07e1de4082/Fichiers6b.apk",
+  "size": 10499405,
+  "sha256": "3293c59bc4965f925f9b6861fbb136600f2542e8513e6d3ff708d6d4e061001c",
+  "notes": "- Menu ☰ rangé par famille : stockage et nettoyage, sauvegarde et transfert, réseau et équipements, sécurité et confidentialité ; chaque groupe se replie.\n- Recherche des fonctions en haut du menu : par nom ou par mot courant (« photo gps », « iperf », « vider cache »), onglets des outils réseau et fiches du guide compris."
 }
