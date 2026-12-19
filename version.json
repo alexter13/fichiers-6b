@@ -1,8 +1,8 @@
 {
-  "version": "2.7.7",
+  "version": "2.7.8",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/acf88cdab100314465cb75525536bfebbb8886ff/Fichiers6b.apk",
-  "size": 10286149,
-  "sha256": "238284596d2877b78d0afc174faa8f077754ad7c2a098837b19cb11486546d34",
-  "notes": "- « Ouvrir avec » : l'appli ouvre désormais les fichiers des autres applis (pièces jointes, téléchargements) : photos, vidéos, texte, PDF, archives, APK, CSV, JSON...\n- Vos serveurs (NAS, SFTP, FTP, WebDAV) dans la fenêtre « Ouvrir / Enregistrer » d'Android, pour toutes les applis.\n- Liens sftp://, smb://, ftp://, davs://, ssh:// ; Réglages > Applications par défaut."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/c78a78feca7684f93ffb257e86c8fc0a398bd071/Fichiers6b.apk",
+  "size": 10368073,
+  "sha256": "52bc538ec7c43043478f04dd327b9192580be8c2fb0a82ab7279af5eac44b67b",
+  "notes": "- Outils réseau : onglet « Tous les outils » en tête, une grille vers chaque outil.\n- Nouveaux : Whois (domaine et adresse IP), IP publique et opérateur, Bonjour, UPnP (ports ouverts par la box), accès à la box, générateur de mots de passe.\n- Réseau local : balayage d'une autre plage et historique daté des balayages (appareils apparus et disparus)."
 }
