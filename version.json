@@ -1,8 +1,8 @@
 {
-  "version": "2.7.6",
+  "version": "2.7.7",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/e785bf6007b447a8293ddc93f8f4120ccdf546b3/Fichiers6b.apk",
-  "size": 10252681,
-  "sha256": "c4a38055f8ecd50b31d35e00bbc1ed30442d0d0d752c112bafc63b3530f88846",
-  "notes": "- Analyse Wi-Fi, onglet Sécurité : détection renforcée des bornes suspectes (point d'accès qui imite un réseau, adresse qui change de nom, nom imité, réseau connu venu d'une borne inconnue, faux hotspot, caméra, coupures répétées).\n- « Localiser cette borne » ouvre la recherche de borne directement sur la borne signalée."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/acf88cdab100314465cb75525536bfebbb8886ff/Fichiers6b.apk",
+  "size": 10286149,
+  "sha256": "238284596d2877b78d0afc174faa8f077754ad7c2a098837b19cb11486546d34",
+  "notes": "- « Ouvrir avec » : l'appli ouvre désormais les fichiers des autres applis (pièces jointes, téléchargements) : photos, vidéos, texte, PDF, archives, APK, CSV, JSON...\n- Vos serveurs (NAS, SFTP, FTP, WebDAV) dans la fenêtre « Ouvrir / Enregistrer » d'Android, pour toutes les applis.\n- Liens sftp://, smb://, ftp://, davs://, ssh:// ; Réglages > Applications par défaut."
 }
