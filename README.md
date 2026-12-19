@@ -10,13 +10,31 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.9**) · Android 8.0 ou plus récent · 9,9 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.10**) · Android 8.0 ou plus récent · 10,0 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.9
+## 🆕 Nouveautés de la version 2.7.10
+
+**Effaceur de métadonnées** (Accueil → *Effaceur de métadonnées*, ou menu Partager d'Android → *Sans métadonnées*) :
+
+- 🧹 **Une photo, plusieurs, un dossier entier ou une photo prise sur le moment**, et les documents PDF, Word, Excel, PowerPoint et LibreOffice
+- 🔍 **Ce que contenait chaque fichier** avant nettoyage : position GPS (avec la carte), appareil, objectif, numéro de série, date de prise de vue, logiciel, auteur, propriétaire ; les informations sensibles en rouge
+- 💾 **Où enregistrer** : Images/Sans métadonnées, un dossier de votre choix, ou à la place de l'original quand c'est possible ; noms aléatoires, suffixe, orientation conservée, partage automatique
+- 📤 **« Sans métadonnées » dans le menu Partager** de toutes les applis : le fichier est nettoyé puis partagé, sans rien enregistrer
+
+**Outils réseau** (Accueil → *Outils réseau* → *Tous les outils*) :
+
+- 🧭 **Configuration réseau** : téléphone (adresses, trafic en direct, signal Wi-Fi), réseau (passerelle, DNS, DNS privé, bail DHCP, MTU, masque, plage, latence vers la box et vers Internet), Internet (adresse publique, opérateur, bloc d'adresses, ville estimée) ; le menu ⋮ de chaque adresse l'envoie vers les autres outils
+- ⏱️ **Latence multiple** : box, DNS publics, Google, YouTube, Microsoft 365, GitHub, Claude… mesurés toutes les 2 secondes, avec moyenne, gigue et pertes ; ajoutez vos propres cibles
+- 🌍 **GeoPing** : ping d'une adresse depuis des sondes du monde entier, de France ou d'un continent, sur une carte
+- 🚀 **iPerf3** : débit en envoi ou en réception vers votre serveur « iperf3 -s » ou un serveur public (Scaleway, Lyon, Paris…), 1 à 8 flux
+- ⏰ **Réveil à distance** : adresse ou diffusion dirigée, port au choix et mot de passe SecureOn
+- 🍏 **Bonjour par appareil** et 📶 **bornes Wi-Fi groupées** par boîtier, nom, fabricant ou canal
+
+### Version 2.7.9
 
 **Détection des traqueurs** (Accueil → *Détection des traqueurs*, ou Outils réseau → *Tous les outils*) :
 
@@ -420,7 +438,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **Visionneuse d'images** : balayage, zoom au pincement
 - **Propriétés** détaillées : taille, droits, emplacement
 - **Empreintes MD5, SHA-1, SHA-256, SHA-512** calculées en une lecture, comparées automatiquement à l'empreinte copiée (vérifier un téléchargement)
-- **Partager sans métadonnées** (GPS, appareil, auteur...) : photos, documents Office et PDF
+- **Effaceur de métadonnées** et **Partager sans métadonnées** (GPS, appareil, numéro de série, auteur...) : photos, lots, dossiers, appareil photo, documents Office et PDF ; entrée « Sans métadonnées » dans le menu Partager d'Android
 - **Analyse d'un APK** : signataire, autorisations sensibles, cohérence avec l'appli installée
 - **Recherche** dans tous les sous-dossiers, avec jokers `*` `?` et recherche dans le contenu des fichiers texte
 - **Gros fichiers** : les 200 fichiers qui prennent le plus de place
@@ -447,7 +465,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **Découverte du réseau** : détection automatique des NAS et serveurs du Wi-Fi (SMB, SFTP, FTP, WebDAV) et **liste des partages** d'un serveur, connexion pré-remplie en un geste
 - **Audit de sécurité** des appareils détectés (une vingtaine de vérifications, rapport Markdown à partager ou enregistrer)
 - **Analyse Wi-Fi** : réseaux à portée (2,4 / 5 / 6 GHz) avec fabricant et distance théorique, occupation et note des canaux, canal conseillé, cadran et suivi du signal, relevé et carte de couverture, évolution de toutes les bornes, constats de sécurité et bornes suspectes, diagnostic de la connexion, test de débit, débit interne, historique des débits, latence en continu, recherche de borne, journal de surveillance, compte rendu PDF et relevé CSV, widget d'écran d'accueil, actualisation à la demande ; les réseaux dont Android ne donne pas le signal sont signalés comme tels
-- **Outils réseau** : ping, ports, DNS, connexion Wi-Fi et QR code Wi-Fi, réveil à distance, calcul de sous-réseaux, lecture de certificats, contrôle de la messagerie d'un domaine (SPF, DKIM, DMARC), trace de route, lecture SNMP
+- **Outils réseau** : configuration réseau détaillée, ping, latence multiple en continu, ports, DNS, Whois, IP publique, trace de route, GeoPing depuis le monde entier, débit iPerf3, Bonjour, UPnP, accès à la box, connexion Wi-Fi et QR code Wi-Fi, réveil à distance (port, SecureOn), calcul de sous-réseaux, lecture de certificats, contrôle de la messagerie d'un domaine (SPF, DKIM, DMARC), lecture SNMP, générateur de mots de passe
 - **Proxy SOCKS5 et HTTP** : la connexion du téléphone pour un PC relié en USB, point d'accès ou Bluetooth ; démarrage automatique avec le partage de connexion, tuile des Réglages rapides
 - **Terminal** SSH, Telnet et **console série par câble USB** (CDC-ACM, FTDI, CP210x, CH340/CH341, PL2303), sessions en onglets
 - **Commandes SSH** sur les serveurs enregistrés en SFTP, avec favoris
@@ -598,7 +616,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.9 : `e36502532e26b8697ca35aef0d566530e5afda8f884c4442b658a0de8f3b58aa`
+- Empreinte SHA-256 de l'APK 2.7.10 : `c49fa16c44ce9a9697f6966656e4f02118043b5097fd22780232ed3216af6011`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
