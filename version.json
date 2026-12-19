@@ -1,8 +1,8 @@
 {
-  "version": "2.7.8",
+  "version": "2.7.9",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/c78a78feca7684f93ffb257e86c8fc0a398bd071/Fichiers6b.apk",
-  "size": 10368073,
-  "sha256": "52bc538ec7c43043478f04dd327b9192580be8c2fb0a82ab7279af5eac44b67b",
-  "notes": "- Outils réseau : onglet « Tous les outils » en tête, une grille vers chaque outil.\n- Nouveaux : Whois (domaine et adresse IP), IP publique et opérateur, Bonjour, UPnP (ports ouverts par la box), accès à la box, générateur de mots de passe.\n- Réseau local : balayage d'une autre plage et historique daté des balayages (appareils apparus et disparus)."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/d0fdbdf806d5d198f6817a4506872f0d7790b2ec/Fichiers6b.apk",
+  "size": 10417269,
+  "sha256": "e36502532e26b8697ca35aef0d566530e5afda8f884c4442b658a0de8f3b58aa",
+  "notes": "- Détection des traqueurs : AirTag, accessoires Localiser d'Apple et de Google, SmartTag, Tile, Chipolo, Pebblebee, avec modèle, état et pile.\n- « Semble vous suivre » quand un traqueur est entendu à plusieurs endroits ; Chercher (jauge et bip) et Faire sonner.\n- Surveillance en arrière-plan facultative avec notification, journal sur 14 jours, rapport et dossier d'audit."
 }
