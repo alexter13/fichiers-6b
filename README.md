@@ -10,13 +10,24 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.6**) · Android 8.0 ou plus récent · 9,8 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.7**) · Android 8.0 ou plus récent · 9,8 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.6
+## 🆕 Nouveautés de la version 2.7.7
+
+**L'appli par défaut d'Android, type par type** :
+
+- 📂 **« Ouvrir avec »** : l'appli apparaît désormais quand une autre appli ouvre un fichier (pièce jointe Gmail, notification de téléchargement, gestionnaire de fichiers). Photo, vidéo, musique, texte et journaux, PDF, tableau CSV, JSON, base SQLite, archive, APK, certificat ; un type inconnu s'ouvre dans l'inspecteur. Un fichier du téléphone s'ouvre comme depuis son dossier (photos voisines, liste de lecture, modification sur place) ; le refermer ramène à l'appli d'origine
+- ⚙️ **Réglages > Applications par défaut** : pour chaque type, l'appli qui l'ouvre d'office ; *Choisir* fait apparaître « Ouvrir avec », où l'on touche Fichiers-toolbox-6b puis « Toujours » (Android ne laisse aucune appli se désigner elle-même)
+- ☁️ **Vos serveurs dans le sélecteur d'Android** : NAS, SFTP, FTP et WebDAV apparaissent dans la fenêtre « Ouvrir / Enregistrer » de toutes les applis, comme Google Drive : ouvrir (vidéo et PDF en continu), enregistrer, créer, renommer, supprimer. Le coffre-fort n'y figure jamais ; avec le verrouillage de l'appli, les serveurs n'apparaissent qu'après l'avoir ouverte. Réglable dans Réglages > Sécurité
+- 🔗 **Liens** sftp://, smb://, ftp://, davs:// : ouvrent la connexion enregistrée au bon dossier, sinon une fiche préremplie (le mot de passe d'un lien n'est jamais repris) ; ssh:// ouvre le terminal
+- 🧹 **« Libérer de l'espace »** des Paramètres > Stockage peut ouvrir le nettoyage de l'appli
+- 📖 Guide : fiches « Ouvrir avec Fichiers-toolbox-6b » et « Mes serveurs dans le sélecteur d'Android »
+
+### Version 2.7.6
 
 **Analyse Wi-Fi : repérer les bornes suspectes** (Accueil → *Analyse Wi-Fi* → onglet *Sécurité*). Analyse passive : l'appli lit seulement ce que les bornes diffusent, rien n'est émis vers elles. Chaque constat dit aussi ce qui peut l'expliquer sans malveillance :
 
@@ -560,7 +571,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.6 : `c4a38055f8ecd50b31d35e00bbc1ed30442d0d0d752c112bafc63b3530f88846`
+- Empreinte SHA-256 de l'APK 2.7.7 : `238284596d2877b78d0afc174faa8f077754ad7c2a098837b19cb11486546d34`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
