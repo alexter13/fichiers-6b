@@ -10,13 +10,25 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.8**) · Android 8.0 ou plus récent · 9,9 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.9**) · Android 8.0 ou plus récent · 9,9 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.8
+## 🆕 Nouveautés de la version 2.7.9
+
+**Détection des traqueurs** (Accueil → *Détection des traqueurs*, ou Outils réseau → *Tous les outils*) :
+
+- 🔎 **Recherche** des traqueurs d'objets : AirTag, accessoires du réseau Localiser d'Apple, traqueurs du réseau Localiser de Google (Chipolo, Pebblebee, Moto Tag…), Samsung SmartTag, Tile ; modèle, état (séparé de son propriétaire ou non) et pile. Jusqu'à 15 minutes, écran éteint compris
+- 🚨 **« Semble vous suivre »** : traqueur entendu au moins 3 fois en 30 minutes à plusieurs endroits ; « À surveiller » quand il reste longtemps au même endroit
+- 📡 **Chercher** : jauge du signal, tendance (vous vous rapprochez ou vous éloignez) et bip
+- 🔔 **Faire sonner** un traqueur séparé de son propriétaire (AirTag, accessoires Localiser, traqueurs Google)
+- 🛡️ **Surveillance en arrière-plan** (facultative) : une courte écoute toutes les 15 minutes environ, et une notification si un traqueur semble vous suivre
+- 🗺️ **Lieux** où il a été entendu, sur une carte ; conseils pour le neutraliser (pile, numéro de série par NFC) ; rapport à partager et constats dans le dossier d'audit
+- 🔒 Tout reste sur le téléphone ; la seule connexion à un traqueur est la sonnerie, quand vous la demandez
+
+### Version 2.7.8
 
 **Outils réseau : toute la trousse dans un onglet** (Accueil → *Outils réseau*) :
 
@@ -586,7 +598,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.8 : `52bc538ec7c43043478f04dd327b9192580be8c2fb0a82ab7279af5eac44b67b`
+- Empreinte SHA-256 de l'APK 2.7.9 : `e36502532e26b8697ca35aef0d566530e5afda8f884c4442b658a0de8f3b58aa`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
