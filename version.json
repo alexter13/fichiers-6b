@@ -1,8 +1,8 @@
 {
-  "version": "2.7.9",
+  "version": "2.7.10",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/d0fdbdf806d5d198f6817a4506872f0d7790b2ec/Fichiers6b.apk",
-  "size": 10417269,
-  "sha256": "e36502532e26b8697ca35aef0d566530e5afda8f884c4442b658a0de8f3b58aa",
-  "notes": "- Détection des traqueurs : AirTag, accessoires Localiser d'Apple et de Google, SmartTag, Tile, Chipolo, Pebblebee, avec modèle, état et pile.\n- « Semble vous suivre » quand un traqueur est entendu à plusieurs endroits ; Chercher (jauge et bip) et Faire sonner.\n- Surveillance en arrière-plan facultative avec notification, journal sur 14 jours, rapport et dossier d'audit."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/23074a4fb0dd13f5294ad8ce9770a583a7c3cd94/Fichiers6b.apk",
+  "size": 10483025,
+  "sha256": "c49fa16c44ce9a9697f6966656e4f02118043b5097fd22780232ed3216af6011",
+  "notes": "- Effaceur de métadonnées : photos, lots, dossiers, appareil photo, PDF et Office ; ce que contient chaque fichier, puis copie propre ou remplacement ; entrée « Sans métadonnées » dans le menu Partager.\n- Outils réseau : configuration détaillée (téléphone, réseau, Internet), latence multiple en continu, GeoPing depuis le monde entier, débit iPerf3.\n- Réveil à distance avec port et mot de passe SecureOn, Bonjour par appareil, bornes Wi-Fi groupées par boîtier, nom, fabricant ou canal."
 }
