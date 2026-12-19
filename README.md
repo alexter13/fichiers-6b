@@ -10,13 +10,22 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.10**) · Android 8.0 ou plus récent · 10,0 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.11**) · Android 8.0 ou plus récent · 10,0 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.10
+## 🆕 Nouveautés de la version 2.7.11
+
+**Menu ☰ réorganisé et recherche des fonctions** :
+
+- 🔎 **Rechercher une fonction**, en haut du menu : tapez un nom ou un mot courant (« doublons », « photo gps », « iperf », « vider cache »), sans vous soucier des accents. Les fonctions trouvées s'ouvrent d'un toucher, onglets des outils réseau compris, suivies des fiches du guide qui en parlent
+- 🗂️ **Fonctions rangées par famille** : Stockage (avec l'analyse, les gros fichiers, les doublons, le nettoyage et la corbeille), Dossiers, Catégories, Favoris, Cloud et serveurs, Sauvegarde et transfert, Réseau et équipements, Sécurité et confidentialité
+- 📁 **Groupes repliables** : touchez le titre d'un groupe pour le replier ; le menu s'en souvient
+- 📖 Guide : fiche « Menu et recherche des fonctions »
+
+### Version 2.7.10
 
 **Effaceur de métadonnées** (Accueil → *Effaceur de métadonnées*, ou menu Partager d'Android → *Sans métadonnées*) :
 
@@ -126,7 +135,7 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### Version 2.7.1
 
-**📖 Guide des fonctionnalités** (menu ☰ ou Accueil → *Guide*) : les 58 fonctions de l'appli, chacune expliquée dans une fiche (à quoi elle sert, comment faire pas à pas, où la trouver, astuce), rangées en 8 rubriques. Une recherche retrouve la bonne fiche (« reseau » trouve « réseau », « winscp » mène au serveur SFTP), le filtre **Nouveautés** montre les fonctions de la version, et le bouton **Ouvrir** mène directement à l'outil.
+**📖 Guide des fonctionnalités** (menu ☰ ou Accueil → *Guide*) : les 68 fonctions de l'appli, chacune expliquée dans une fiche (à quoi elle sert, comment faire pas à pas, où la trouver, astuce), rangées en 8 rubriques. Une recherche retrouve la bonne fiche (« reseau » trouve « réseau », « winscp » mène au serveur SFTP), le filtre **Nouveautés** montre les fonctions de la version, et le bouton **Ouvrir** mène directement à l'outil.
 
 - ❓ **Bouton ? dans chaque outil** : sa fiche s'affiche par-dessus l'écran, avec ce qu'il faut autoriser (Wi-Fi, Position, Bluetooth, Shizuku, notifications, batterie…) et son **état en direct** (✓ réglé, ✗ à régler) ; un bouton règle chaque point, et les problèmes fréquents de l'écran suivent
 - 🛠️ **Rubrique Dépannage** : 14 problèmes fréquents et leur solution (serveur qui refuse de démarrer, PC qui ne joint pas le téléphone, aucun journal syslog, interrupteur grisé « paramètres restreints », Shizuku arrêté, recherche Bluetooth ou Wi-Fi vide, service coupé par l'économie de batterie, câble console non reconnu, empreinte de serveur changée…)
@@ -418,6 +427,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - Catégories avec compteurs : **Images, Vidéos, Audio, Documents, Archives, APK, Applications, Téléchargements, Corbeille**
 - Accès rapide aux dossiers courants et à vos favoris, fichiers récents en vignettes
 - **Guide des fonctionnalités et aide de chaque écran** (bouton ?) : chaque fonction expliquée pas à pas, autorisations en direct, dépannage, guide en PDF
+- **Menu rangé par famille et recherche des fonctions** : retrouver n'importe quel outil par son nom ou un mot courant
 
 ### 📂 Navigation
 - Stockage interne, **carte SD**, **clé USB OTG** et racine du système
@@ -616,7 +626,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.10 : `c49fa16c44ce9a9697f6966656e4f02118043b5097fd22780232ed3216af6011`
+- Empreinte SHA-256 de l'APK 2.7.11 : `3293c59bc4965f925f9b6861fbb136600f2542e8513e6d3ff708d6d4e061001c`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
