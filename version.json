@@ -1,8 +1,8 @@
 {
-  "version": "2.7.11",
+  "version": "2.7.12",
   "apk": "Fichiers6b.apk",
-  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/897b2a9925c4f88fdac5408b03d42a07e1de4082/Fichiers6b.apk",
-  "size": 10499405,
-  "sha256": "3293c59bc4965f925f9b6861fbb136600f2542e8513e6d3ff708d6d4e061001c",
-  "notes": "- Menu ☰ rangé par famille : stockage et nettoyage, sauvegarde et transfert, réseau et équipements, sécurité et confidentialité ; chaque groupe se replie.\n- Recherche des fonctions en haut du menu : par nom ou par mot courant (« photo gps », « iperf », « vider cache »), onglets des outils réseau et fiches du guide compris."
+  "url": "https://raw.githubusercontent.com/alexter13/fichiers-6b/f6273eff450649a72fdd1b89169e739e71e7efdc/Fichiers6b.apk",
+  "size": 10631107,
+  "sha256": "7d7d9db4e3c4ebd5d0663af2e8c8468cf269c67a888aa0bfa632b01478ac59c4",
+  "notes": "- Audit depuis le Wi-Fi : ce qu'un attaquant connecté au Wi-Fi d'une entreprise voit et atteint (isolation entre clients, cloisonnement des VLAN, contrôleurs de domaine, services sensibles, usurpation de noms, sortie vers Internet).\n- Rôle du Wi-Fi (invités, interne, autre) pour régler la gravité ; plan d'adressage connu, appareil témoin et serveur de test facultatifs ; seules les adresses privées ou déclarées sont testées.\n- Profils Rapide, Standard (par défaut) et Complet (avec identifiants par défaut) ; tout s'enchaîne en tâche de fond, connexions liées au Wi-Fi audité.\n- Rapport : synthèse, limites de l'audit, PDF, archive ZIP (Markdown, CSV, JSON) et partage ; historique dans l'appli et comparaison de deux audits."
 }
