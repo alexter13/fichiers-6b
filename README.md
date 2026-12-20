@@ -10,13 +10,26 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.12**) · Android 8.0 ou plus récent · 10,1 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.13**) · Android 8.0 ou plus récent · 10,2 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.12
+## 🆕 Nouveautés de la version 2.7.13
+
+**Audit depuis le Wi-Fi**, suite :
+
+- 🛡️ **Garde-fou** : la liaison au Wi-Fi est vérifiée après chaque étape. Si le Wi-Fi tombe, change de réseau ou se fait brider (quarantaine NAC), l'étape est déclarée **non valable** au lieu de conclure « rien ne répond », et l'audit s'arrête ; un re-test final le confirme
+- 📒 **Journal horodaté** de chaque action (cible, port, résultat) et **empreintes SHA-256** du rapport et du journal, dans l'archive et le PDF : la preuve de ce que l'outil a fait
+- 🗂️ **Annuaire** : lecture LDAP anonyme des contrôleurs de domaine joignables (comptes lisibles sans identifiant ?)
+- 🌐 **Sorties hors TCP** : ping, NTP, DNS sur TLS et sur HTTPS ; portail captif servi en HTTP signalé
+- ✅ **Plan d'action** priorisé (immédiat, sous 3 mois, planifié) avec le guide de l'ANSSI qui traite chaque constat
+- 🧩 **Matrice des Wi-Fi** d'un même client (invités, interne, objets connectés) : qui atteint quoi, d'un coup d'œil
+- 🩺 **Autodiagnostic** (30 s, sans balayage) : ce que ce téléphone sait faire sur ce Wi-Fi avant de lancer l'audit
+- 🧪 Testé automatiquement à chaque version sur un **réseau d'entreprise simulé** (vrais paquets, pare-feu, DNS, annuaire) et sur un **émulateur Android**
+
+### Version 2.7.12
 
 **Audit depuis le Wi-Fi** (menu ☰ → *Réseau et équipements*, ou Outils réseau → *Tous les outils*) : ce qu'un visiteur ou un attaquant connecté au Wi-Fi d'une entreprise voit et atteint, en un seul lancement.
 
@@ -645,7 +658,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.12 : `7d7d9db4e3c4ebd5d0663af2e8c8468cf269c67a888aa0bfa632b01478ac59c4`
+- Empreinte SHA-256 de l'APK 2.7.13 : `0c4b4f59e75cbb9f0abad33e46bf65a905e4638eb7e45b2e11b8654a10fc4717`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
