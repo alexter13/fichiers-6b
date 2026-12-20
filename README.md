@@ -10,13 +10,31 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### 👉 [Télécharger Fichiers-toolbox-6b](https://github.com/alexter13/fichiers-6b/raw/main/Fichiers6b.apk) 👈
 
-*Lien direct, toujours la dernière version (actuellement **2.7.11**) · Android 8.0 ou plus récent · 10,0 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
+*Lien direct, toujours la dernière version (actuellement **2.7.12**) · Android 8.0 ou plus récent · 10,1 Mo · [versions précédentes](https://github.com/alexter13/fichiers-6b/commits/main/Fichiers6b.apk)*
 
 </div>
 
 ---
 
-## 🆕 Nouveautés de la version 2.7.11
+## 🆕 Nouveautés de la version 2.7.12
+
+**Audit depuis le Wi-Fi** (menu ☰ → *Réseau et équipements*, ou Outils réseau → *Tous les outils*) : ce qu'un visiteur ou un attaquant connecté au Wi-Fi d'une entreprise voit et atteint, en un seul lancement.
+
+- ☑️ **Étapes à cocher** et trois profils : **Rapide** (environ 5 min), **Standard** (par défaut) et **Complet** (balayage étendu, ports étendus, identifiants par défaut) ; le choix est retenu
+- 🎚️ **Rôle du Wi-Fi** (invités, interne, autre) : il règle la gravité des constats. Un contrôleur de domaine joignable est normal sur un Wi-Fi interne, critique sur un Wi-Fi invités
+- 🎯 **Périmètre maîtrisé** : seules les adresses privées, celles du réseau du téléphone et celles que vous déclarez (plan d'adressage, retenu par client) sont testées ; une adresse publique donnée par le DNS interne est notée « hors périmètre », jamais contactée
+- 🔗 **Connexions liées au Wi-Fi audité**, même quand Android préfère les données mobiles (portail captif, VLAN sans Internet) ; avant un portail captif, l'audit montre ce qui est accessible sans compte
+- 📶 **Accès** : protection du Wi-Fi (clé partagée ou 802.1X), WPS, PMF, bornes suspectes, domaine et DNS internes annoncés par le DHCP
+- 🧍 **Isolation entre clients** : appareils qui répondent (services, ping, refus de connexion, voisins IPv6) et, pour un verdict sûr, un **appareil témoin** (second téléphone avec « Partage Wi-Fi vers PC » ouvert)
+- 🧱 **Cloisonnement (VLAN)** : contrôleurs de domaine (IPv4 et IPv6) et noms internes du DNS, plan déclaré, routeurs du chemin vers Internet, passerelles des plages privées, interfaces d'administration. Un réseau où seule la passerelle répond est balayé avant de conclure : c'est souvent l'interface du pare-feu, pas le réseau
+- 👂 **Écoute passive** : requêtes de noms en diffusion (LLMNR, mDNS) et absence de « wpad » dans le DNS, qui exposent à l'usurpation de noms ; rien n'est émis
+- 🔐 **Services sensibles** des appareils joignables (partages anonymes, SNMP public, bureau à distance, Telnet, bases sans mot de passe, TLS obsolète…) et, en profil Complet, **identifiants par défaut** : pages web (authentification et formulaires simples), SSH, Telnet, FTP, SNMP, 3 à 6 essais par service
+- 🌐 **Sortie vers Internet** : adresse publique, ports sortants **confirmés par la réponse du serveur de test** (portquiz.net ou le vôtre), ports interceptés signalés à part, DNS extérieurs
+- 📄 **Rapport** : synthèse « ce qu'un attaquant voit et atteint », constats de Critique à Info avec leur correction, **limites de l'audit** écrites noir sur blanc, **PDF** et **archive ZIP** (Markdown, CSV, JSON) à partager par mail ou autre ; le rapport s'ajoute aussi au dossier d'audit
+- 🗂️ **Historique et comparaison** : chaque rapport est enregistré dans l'appli dès la fin ; « Comparer » montre les constats nouveaux ou disparus, les cibles et les ports qui ont changé entre deux audits
+- ⏳ Tâche de fond avec notification, écran éteint possible, arrêt à tout moment (le rapport garde ce qui est relevé)
+
+### Version 2.7.11
 
 **Menu ☰ réorganisé et recherche des fonctions** :
 
@@ -135,7 +153,7 @@ Gratuit, complet et respectueux de votre vie privée — édité par [6bernova](
 
 ### Version 2.7.1
 
-**📖 Guide des fonctionnalités** (menu ☰ ou Accueil → *Guide*) : les 68 fonctions de l'appli, chacune expliquée dans une fiche (à quoi elle sert, comment faire pas à pas, où la trouver, astuce), rangées en 8 rubriques. Une recherche retrouve la bonne fiche (« reseau » trouve « réseau », « winscp » mène au serveur SFTP), le filtre **Nouveautés** montre les fonctions de la version, et le bouton **Ouvrir** mène directement à l'outil.
+**📖 Guide des fonctionnalités** (menu ☰ ou Accueil → *Guide*) : les 69 fonctions de l'appli, chacune expliquée dans une fiche (à quoi elle sert, comment faire pas à pas, où la trouver, astuce), rangées en 8 rubriques. Une recherche retrouve la bonne fiche (« reseau » trouve « réseau », « winscp » mène au serveur SFTP), le filtre **Nouveautés** montre les fonctions de la version, et le bouton **Ouvrir** mène directement à l'outil.
 
 - ❓ **Bouton ? dans chaque outil** : sa fiche s'affiche par-dessus l'écran, avec ce qu'il faut autoriser (Wi-Fi, Position, Bluetooth, Shizuku, notifications, batterie…) et son **état en direct** (✓ réglé, ✗ à régler) ; un bouton règle chaque point, et les problèmes fréquents de l'écran suivent
 - 🛠️ **Rubrique Dépannage** : 14 problèmes fréquents et leur solution (serveur qui refuse de démarrer, PC qui ne joint pas le téléphone, aucun journal syslog, interrupteur grisé « paramètres restreints », Shizuku arrêté, recherche Bluetooth ou Wi-Fi vide, service coupé par l'économie de batterie, câble console non reconnu, empreinte de serveur changée…)
@@ -475,6 +493,7 @@ Inutile de revenir sur cette page : **à chaque ouverture, l'application regarde
 - **Découverte du réseau** : détection automatique des NAS et serveurs du Wi-Fi (SMB, SFTP, FTP, WebDAV) et **liste des partages** d'un serveur, connexion pré-remplie en un geste
 - **Audit de sécurité** des appareils détectés (une vingtaine de vérifications, rapport Markdown à partager ou enregistrer)
 - **Analyse Wi-Fi** : réseaux à portée (2,4 / 5 / 6 GHz) avec fabricant et distance théorique, occupation et note des canaux, canal conseillé, cadran et suivi du signal, relevé et carte de couverture, évolution de toutes les bornes, constats de sécurité et bornes suspectes, diagnostic de la connexion, test de débit, débit interne, historique des débits, latence en continu, recherche de borne, journal de surveillance, compte rendu PDF et relevé CSV, widget d'écran d'accueil, actualisation à la demande ; les réseaux dont Android ne donne pas le signal sont signalés comme tels
+- **Audit depuis le Wi-Fi** : isolation entre clients, cloisonnement des VLAN, services sensibles, usurpation de noms, sortie vers Internet, rapport PDF et ZIP, historique et comparaison
 - **Outils réseau** : configuration réseau détaillée, ping, latence multiple en continu, ports, DNS, Whois, IP publique, trace de route, GeoPing depuis le monde entier, débit iPerf3, Bonjour, UPnP, accès à la box, connexion Wi-Fi et QR code Wi-Fi, réveil à distance (port, SecureOn), calcul de sous-réseaux, lecture de certificats, contrôle de la messagerie d'un domaine (SPF, DKIM, DMARC), lecture SNMP, générateur de mots de passe
 - **Proxy SOCKS5 et HTTP** : la connexion du téléphone pour un PC relié en USB, point d'accès ou Bluetooth ; démarrage automatique avec le partage de connexion, tuile des Réglages rapides
 - **Terminal** SSH, Telnet et **console série par câble USB** (CDC-ACM, FTDI, CP210x, CH340/CH341, PL2303), sessions en onglets
@@ -626,7 +645,7 @@ Tant que l'application est en test chez Google, **l'autorisation expire au bout 
 
 ## ✅ Vérifier l'authenticité
 
-- Empreinte SHA-256 de l'APK 2.7.11 : `3293c59bc4965f925f9b6861fbb136600f2542e8513e6d3ff708d6d4e061001c`
+- Empreinte SHA-256 de l'APK 2.7.12 : `7d7d9db4e3c4ebd5d0663af2e8c8468cf269c67a888aa0bfa632b01478ac59c4`
 - Certificat de signature (SHA-256) : `B6:B9:3D:81:05:8F:BD:C4:00:4D:05:87:8E:6F:0D:35:37:89:C4:AC:6B:03:FF:9D:89:2B:C4:0D:95:5E:FB:EB`
 
 <div align="center">
